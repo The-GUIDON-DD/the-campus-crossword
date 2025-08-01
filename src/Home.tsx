@@ -1,17 +1,39 @@
+import { Link } from "react-router";
+
 export default function Home() {
   return (
-    <>
-      <p>Hey Ateneans!</p>
-      <p>
-        Adapting to a diverse environment while catching up with school lingo
-        can be one of the most challenging parts of colleg life. Refresh and
-        learn yuor campus ABCs through Vantage Magazine's crossword puzzles,
-        curated for and about the Ateneo.
-      </p>
-      <p>
-        Freshman or not, challenge and ask yourself: how well do you really know
-        our Blue-lingo?
-      </p>
-    </>
+    <section className="flex flex-col px-25 py-10 items-center justify-center">
+      <img className="w-0.8" src="/assets/title.svg" alt="" />
+      <section className="flex flex-col w-lg gap-4">
+        <p>Hey Ateneans!</p>
+        <p>
+          Adapting to a diverse environment while catching up with school lingo
+          can be one of the most challenging parts of college life. Refresh and
+          learn your campus ABCs through Vantage Magazine's crossword puzzles,
+          curated for and about the Ateneo.
+        </p>
+        <p>
+          Freshman or not, challenge and ask yourself: how well do you really
+          know our Blue-lingo?
+        </p>
+      </section>
+      <section className="flex flex-col mt-5 gap-2">
+        <Link to="/instructions">
+          <p className="bg-primary text-white py-1 px-5 rounded-sm">
+            How to Play
+          </p>
+        </Link>
+        <Link to="/">
+          <p className="bg-primary text-white py-1 px-5 rounded-sm">
+            Play Today's Crossword
+          </p>
+        </Link>
+        <Link to="/archives">
+          <p className="bg-primary text-white py-1 px-5 rounded-sm">
+            See All Games
+          </p>
+        </Link>
+      </section>
+    </section>
   );
 }
