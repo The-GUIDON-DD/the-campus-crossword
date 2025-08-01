@@ -2,9 +2,13 @@
 
 @theme {
   --color-accent: #fdd666;
-  --color-main: #062e6f;
+  --color-primary: #062e6f;
   --color-light: #d9d9d9;
   --color-error: #db4437;
+}
+
+a {
+  color: white;
 }
 
 :root {
