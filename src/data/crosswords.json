@@ -68,5 +68,87 @@
 				}
 			}
 		}
+	},
+	{
+		"date": "August 6, 2025",
+		"theme": "Levelling the Academic Field",
+		"crossword": {
+			"across": {
+				"1": { 
+					"clue":" Not a limb, not the torso, but the arm that supports students through responsible governance.", 
+					"answer": "SANGGU", 
+					"row": 6, 
+					"col": 13 
+				},
+				"4": { 
+					"clue": "A highly anticipated annual event held in October that showcases boundless love, school pride, and local talent.", 
+					"answer": "ONEBIGPRIDE", 
+					"row": 11, 
+					"col": 2 
+				},
+				"5": { 
+					"clue": "A premier project by Ateneo BOx, with the main event being a concert-for-a-cause aimed at animal welfare awareness in the Philippines.", 
+					"answer": "LOVEBOX", 
+					"row": 2, 
+					"col": 11 
+				},
+				"11": { 
+					"clue": "The SocSci building’s nest of funky bean bags for sleepy Ateneans.", 
+					"answer": "BLUESNOOZE", 
+					"row": 7, 
+					"col": 0 
+				}
+			},
+			"down": {
+				"2": { 
+					"clue": "An archetype born and bred in blue, one who carries the Magis tradition since prep until college!", 
+					"answer": "HOMEGROWN", 
+					"row": 1, 
+					"col": 7 
+				},
+				"3": { 
+					"clue": "The common WiFi used by students and guests on campus that is  known for its monthly password switch-ups!", 
+					"answer": "GUESTONE", 
+					"row": 6, 
+					"col": 16 
+				},
+				"6": { 
+					"clue": "A busy yet not-so-well-known area situated between Red Brick Road and Zen Garden! This is either bustling with art and sticker pop-up stalls or a clean walkway to serve as a handy shortcut to class!", 
+					"answer": "LSPROMENADE", 
+					"row": 2, 
+					"col": 11 
+				},
+				"7": { 
+					"clue": "A digital academic hub used by all Ateneans, which houses everything about you as a student. Known for being a buzzword during early enlistment and its unpredictable crashes.", 
+					"answer": "AISIS", 
+					"row": 10, 
+					"col": 6 
+				},
+				"8": { 
+					"clue": "A beloved campus figure who has remained in the hearts of many through her warm words and countless paper copies.", 
+					"answer": "ATEALMA", 
+					"row": 0, 
+					"col": 14 
+				},
+				"9": { 
+					"clue": "The famous sports association that hosts tournaments and builds school rivalries or athletic politics.", 
+					"answer": "UAAP", 
+					"row": 6, 
+					"col": 18 
+				},
+				"10": { 
+					"clue": "A popular path situated comfortably between Faura Hall and Horacio De Orata that is filled with benches, trees, and a handful of lovers.", 
+					"answer": "LOVERSLANE", 
+					"row": 2, 
+					"col": 4 
+				},
+				"12": { 
+					"clue": "The beloved furry friends of the campus. Beware of them as they can steal your heart and food!'", 
+					"answer": "CATENEAN", 
+					"row": 2, 
+					"col": 9 
+				}
+			}
+ 		}
 	}
 ]
