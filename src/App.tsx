@@ -1,11 +1,12 @@
 import { useRef, useState } from "react";
+import reactLogo from "./assets/react.svg";
+import viteLogo from "/vite.svg";
 import data from "./data/crosswords.json";
 import "./App.css";
 
 import {
   CrosswordGrid,
   CrosswordProvider,
-  DirectionClues,
   ThemeProvider,
 } from "@jaredreisinger/react-crossword";
 
@@ -14,31 +15,30 @@ function App() {
 
   return (
     <>
-      {/* <button onClick={() => { crosswordRef.current.fillAllAnswers() }}>Fill Crossword</button> */}
-      <main className="w-2/3 p-10 pr-5">
-        <ThemeProvider
-          theme={{
-            allowNonSquare: true,
-            gridBackground: "#white",
-            cellBackground: "white",
-            cellBorder: "#444444",
-            textColor: "#444444",
-            numberColor: "#444444",
-            focusBackground: "#D988CA",
-            highlightBackground: "#F9DDF4",
-          }}
-        >
-          <CrosswordProvider data={data[0].crossword} ref={crosswordRef}>
-            <CrosswordGrid />
-          </CrosswordProvider>
-        </ThemeProvider>
-      </main>
-      <aside className="w-1/3 text-left p-10">
+      <div>
+        <a href="https://vite.dev" target="_blank">
+          <img src={viteLogo} className="logo" alt="Vite logo" />
+        </a>
+        <a href="https://react.dev" target="_blank">
+          <img src={reactLogo} className="logo react" alt="React logo" />
+        </a>
+      </div>
+      <button
+        onClick={() => {
+          crosswordRef.current.fillAllAnswers();
+        }}
+      >
+        Fill Crossword
+      </button>
+      <ThemeProvider
+        theme={{
+          allowNonSquare: true,
+        }}
+      >
         <CrosswordProvider data={data[0].crossword} ref={crosswordRef}>
-          <DirectionClues direction="across" />
-          <DirectionClues direction="down" />
+          <CrosswordGrid />
         </CrosswordProvider>
-      </aside>
+      </ThemeProvider>
     </>
   );
 }

@@ -1,10 +1,20 @@
+* {
+  background-color: #f4f4f4;
+  color: black;
+}
+
 .direction {
   padding: 1em;
   border: 1px solid black;
   margin: 1em;
   border-radius: 1em;
+  background-color: #f7f7f7;
 }
 
 .direction > .header {
   display: none;
+}
+
+.direction > .clue {
+  padding-bottom: 0.5em;
 }

@@ -15,7 +15,7 @@ function CrosswordComponent() {
   return (
     <>
       {/* <button onClick={() => { crosswordRef.current.fillAllAnswers() }}>Fill Crossword</button> */}
-      <main className="w-2/3 p-10 pr-5">
+      <main className="w-1/2 p-10 pr-5">
         <ThemeProvider
           theme={{
             allowNonSquare: true,
@@ -33,9 +33,11 @@ function CrosswordComponent() {
           </CrosswordProvider>
         </ThemeProvider>
       </main>
-      <aside className="w-1/3 text-left p-10">
+      <aside className="w-1/2 text-left p-10">
         <CrosswordProvider data={data[0].crossword} ref={crosswordRef}>
+          <h2 className="font-bold pl-5 text-2xl">Across</h2>
           <DirectionClues direction="across" />
+          <h2 className="font-bold pl-5 text-2xl">Down</h2>
           <DirectionClues direction="down" />
         </CrosswordProvider>
       </aside>
