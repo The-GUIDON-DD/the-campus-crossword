@@ -1,8 +1,10 @@
 import { useRef, useState } from "react";
 import data from "../data/crosswords.json";
 import "./CrosswordComponent.css";
+import ClueDisplay from "./ClueDisplay";
 
 import {
+  Clue,
   CrosswordGrid,
   CrosswordProvider,
   DirectionClues,
@@ -15,7 +17,8 @@ function CrosswordComponent() {
   return (
     <>
       {/* <button onClick={() => { crosswordRef.current.fillAllAnswers() }}>Fill Crossword</button> */}
-      <main className="w-1/2 p-10 pr-5">
+      <main className="w-auto p-10 pr-5 h-full">
+        <ClueDisplay></ClueDisplay>
         <ThemeProvider
           theme={{
             allowNonSquare: true,
@@ -29,11 +32,13 @@ function CrosswordComponent() {
           }}
         >
           <CrosswordProvider data={data[0].crossword} ref={crosswordRef}>
-            <CrosswordGrid />
+            <div className="w-150">
+              <CrosswordGrid />
+            </div>
           </CrosswordProvider>
         </ThemeProvider>
       </main>
-      <aside className="w-1/2 text-left p-10">
+      <aside className="w-1/2 text-left p-10 h-full">
         <CrosswordProvider data={data[0].crossword} ref={crosswordRef}>
           <h2 className="font-bold pl-5 text-2xl">Across</h2>
           <DirectionClues direction="across" />
