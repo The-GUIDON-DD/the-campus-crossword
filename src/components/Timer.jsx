@@ -1,6 +1,6 @@
-import { useImperativeHandle, useState, useEffect } from "react";
+import { useImperativeHandle, useState, useEffect, forwardRef } from "react";
 
-export default function Timer({ ref }) {
+const Timer = forwardRef(function Timer(props, ref) {
   const [timer, setTimer] = useState(0);
   const [isActive, setActive] = useState(false);
   const [isPaused, setPaused] = useState(true);
@@ -21,21 +21,6 @@ export default function Timer({ ref }) {
     return () => clearInterval(interval);
   }, [isActive, isPaused, timer]);
 
-  function startTimer() {
-    setActive(true);
-    setPaused(false);
-  }
-
-  function pauseTimer() {
-    setPaused(true);
-  }
-
-  function resetTimer() {
-    setActive(false);
-    setPaused(true);
-    setTimer(0);
-  }
-
   function formatTime(ticks) {
     const min = Math.floor(ticks / 60);
     const sec = ticks % 60;
@@ -47,9 +32,18 @@ export default function Timer({ ref }) {
 
   useImperativeHandle(ref, () => {
     return {
-      startTimer,
-      pauseTimer,
-      resetTimer,
+      startTimer() {
+        setActive(true);
+        setPaused(false);
+      },
+      pauseTimer() {
+        setPaused(true);
+      },
+      resetTimer() {
+        setActive(false);
+        setPaused(true);
+        setTimer(0);
+      },
     };
   }, [isActive, isPaused, timer]);
 
@@ -58,4 +52,6 @@ export default function Timer({ ref }) {
       <p>{formatTime(timer)}</p>
     </div>
   );
-}
+});
+
+export default Timer;
