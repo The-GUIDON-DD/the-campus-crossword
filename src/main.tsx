@@ -7,13 +7,15 @@ import Layout from "./Layout.tsx";
 import Home from "./Home.tsx";
 
 createRoot(document.getElementById("root")!).render(
-  <StrictMode>
-    <BrowserRouter>
-      <Routes>
-        <Route path="/" element={<Layout />}>
-          <Route index element={<Home />} />
-        </Route>
-      </Routes>
-    </BrowserRouter>
-  </StrictMode>,
+  // <StrictMode>
+  //   <BrowserRouter>
+  //     <Routes>
+  //       <Route path="/" element={<Layout />}>
+  //         <Route index element={<Home />} />
+  //       </Route>
+  //     </Routes>
+  //   </BrowserRouter>
+  // </StrictMode>,
+
+  <App></App>,
 );
