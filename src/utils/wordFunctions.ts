@@ -1,6 +1,6 @@
 import data from "../data/crosswords.json";
 
-function advanceCell(posX, posY, direction) {
+function advanceCell(posX: number, posY: number, direction: "across" | "down") {
   if (direction == "across") {
     return { x: posX + 1, y: posY };
   }
@@ -8,13 +8,14 @@ function advanceCell(posX, posY, direction) {
   return { x: posX, y: posY + 1 };
 }
 
-function clearWord(
+export function clearWord(
   day: number,
   direction: string,
-  clue: number,
+  clue: string,
   setGuess: (row: number, col: number, guess: string) => any,
 ) {
-  const selectedClue = data[day].crossword[direction][clue];
+  console.log(day, direction, clue);
+  const selectedClue = data[day]["crossword"][direction][clue];
 
   let position = { x: selectedClue.col, y: selectedClue.row };
 
