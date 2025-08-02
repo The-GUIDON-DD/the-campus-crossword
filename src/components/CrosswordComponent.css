@@ -1,0 +1,10 @@
+.direction {
+  padding: 1em;
+  border: 1px solid black;
+  margin: 1em;
+  border-radius: 1em;
+}
+
+.direction > .header {
+  display: none;
+}
