@@ -5,7 +5,7 @@ import App from "./App.tsx";
 import { BrowserRouter, Route, Routes } from "react-router";
 import Layout from "./Layout.tsx";
 import Home from "./Home.tsx";
-import CrosswordComponent from "./components/CrosswordComponent.tsx";
+import CrosswordPage from "./components/CrosswordPage.tsx";
 
 createRoot(document.getElementById("root")!).render(
   // <StrictMode>
@@ -18,5 +18,5 @@ createRoot(document.getElementById("root")!).render(
   //   </BrowserRouter>
   // </StrictMode>,
 
-  <CrosswordComponent></CrosswordComponent>,
+  <CrosswordPage></CrosswordPage>,
 );
