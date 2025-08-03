@@ -1,13 +1,16 @@
-function CrosswordInstructions() {
+function CrosswordInstructions({ onClose }) {
   return (
     <>
       <div className="flex justify-center">
-        <div className="m-50 flex-col gap-5 text-black text-left border border-[#FCD666] rounded-2xl">
+        <div className="flex-col gap-5 text-black text-left border-2 border-[#FCD666] rounded-2xl">
           <div className="bg-[#FCD666] rounded-xl px-5 py-5 gap-2 flex flex-col items-left m-4 w-170 shadow-sm">
-            <button className="place-self-end">
-              <img src="/assets/close.svg" alt="Close" className="w-5 h-5" />
-            </button>
-            <h1 className="text-2xl font-bold">How to Play</h1>
+            <img
+              onClick={onClose}
+              src="/assets/close.svg"
+              alt="Close"
+              className="w-7 h-7 place-self-end"
+            />
+            <h2 className="text-[24px] font-bold">How to Play</h2>
             <p className="text-base mb-5">
               The Campus Crossword will have three releases. Each puzzle will
               have different difficulty levels and categories, featuring terms
