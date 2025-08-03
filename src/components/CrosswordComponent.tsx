@@ -1,7 +1,6 @@
 import { useRef, useState } from "react";
 import data from "../data/crosswords.json";
 import "./CrosswordComponent.css";
-import ClueDisplay from "./ClueDisplay";
 
 import {
   Clue,
@@ -32,7 +31,6 @@ function CrosswordComponent() {
         <CrosswordProvider data={data[0].crossword} ref={crosswordRef}>
           <main className="w-auto p-10 pr-5 h-full flex">
             <div className="w-150">
-              <ClueDisplay />
               <CrosswordGrid />
             </div>
           </main>
