@@ -1,5 +1,5 @@
 import { useParams } from "react-router";
-import { useRef, useState } from "react";
+import { useRef } from "react";
 import data from "../data/crosswords.json";
 import CrosswordComponent from "./CrosswordComponent";
 import {
@@ -9,7 +9,22 @@ import {
 
 function CrosswordPage() {
   const crosswordRef = useRef(null);
-  const game = data[0].crossword;
+  const { gameIndex } = useParams();
+
+  const index = parseInt(gameIndex || "", 10);
+
+  const isValid = !isNaN(index) && index >= 0 && index < data.length;
+
+  if (!isValid) {
+    return (
+      <div className="p-10 text-center text-2xl text-red-500">
+        Game not found.
+      </div>
+    );
+  }
+
+  const game = data[index].crossword;
+
   return (
     <ThemeProvider
       theme={{
