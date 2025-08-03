@@ -13,7 +13,7 @@ function CrosswordComponent() {
           <SingleClues />
         </div>
       </main>
-      <aside className="w-1/2 text-left p-10 h-full flex flex-row">
+      <aside className="w-1/2 text-left p-10 h-full flex-row hidden md:flex">
         <div className="flex flex-col">
           <h2 className="font-bold pl-5 text-2xl mb-1">Across</h2>
           <DirectionClues direction="across" />
