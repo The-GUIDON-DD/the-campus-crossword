@@ -5,16 +5,7 @@ import data from "../data/crosswords.json";
 
 export default function SingleClues() {
   const {
-    // rows,
-    // cols,
-    // gridData,
-    // handleInputKeyDown,
-    // handleInputChange,
-    // handleCellClick,
-    // handleInputClick,
-    // registerFocusHandler,
     focused,
-    // selectedPosition: { row: focusedRow, col: focusedCol },
     selectedDirection: currentDirection,
     selectedNumber: currentNumber,
   } = useContext(CrosswordContext);
