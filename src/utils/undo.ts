@@ -4,25 +4,22 @@ export interface CrosswordAction {
   col: number;
 }
 
-type UndoStack = CrosswordAction[];
-type RedoStack = CrosswordAction[];
-
 export interface UndoState {
-  undos: UndoStack;
-  redos: RedoStack;
+  undos: CrosswordAction[];
+  redos: CrosswordAction[];
 }
 
-export type UndoActions = "undo" | "redo" | "add guess";
+export type UndoAction =
+  | { type: "undo" }
+  | { type: "redo" }
+  | { type: "add guess"; data: string };
 
-export const initialUndo = {
+export const initialUndo: UndoState = {
   undos: [],
   redos: [],
 };
 
-export function undoReducer(
-  state: UndoState,
-  action: { type: UndoActions; data?: CrosswordAction },
-) {
+export function undoReducer(state: UndoState, action: UndoAction): UndoState {
   switch (action.type) {
     case "undo": {
       return {
@@ -38,6 +35,11 @@ export function undoReducer(
     }
     case "add guess": {
       return { undos: [action.data, ...state.undos], redos: [] };
+    }
+    default: {
+      throw Error(
+        "invalid action given: available actions are 'undo', 'redo', 'add guess'.",
+      );
     }
   }
 }
