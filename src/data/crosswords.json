@@ -1,72 +1,160 @@
 [
-	{
-		"date": "August 6, 2025",
-		"theme": "Levelling the Academic Field",
-		"crossword": {
-			"down": {
-				"1": {
-					"clue": "A Facebook group that acts like a guide for students during enlistment season.",
-					"answer": "PROFSTOPICK",
-					"row": 3,
-					"col": 0
-				},
-				"3": {
-					"clue": "A nickname for the extention of 2 ACROSS, known for night meetings, group study sessions, and 24/7 access during finals week.",
-					"answer": "MACCI",
-					"row": 0,
-					"col": 6
-				},
-				"4": {
-					"clue": "Conducted by the Registrar's Office, this process allows students to make adjustments to their enrolled classes.",
-					"answer": "LOADREV",
-					"row": 4,
-					"col": 4
-				},
-				"5": {
-					"clue": "Conducted by the Registrar's Office, this process allows students to make adjustments to their enrolled classes.",
-					"answer": "PIPAC",
-					"row": 6,
-					"col": 2
-				},
-				"7": {
-					"clue": "Home to the Society of Jesus and many Atenean Jesuits.",
-					"answer": "GESU",
-					"row": 9,
-					"col": 7
-				},
-				"8": {
-					"clue": "Do you happen to be an Atenean going to MVP or Faura? Just follow the ___ brick road!",
-					"answer": "RED",
-					"row": 6,
-					"col": 11
-				},
-				"10": {
-					"clue": "Title given to a student who achieves a QPI of 3.35 or higher in a semester.",
-					"answer": "DEANSLISTER",
-					"row": 6,
-					"col": 14
-				}
-			},
-			"across": {
-				"2": {
-					"clue": "The Ateneo is home to plenty of study hubs, be it old or new.",
-					"answer": "RIZALLIBRARY",
-					"row": 4,
-					"col": 0
-				},
-				"6": {
-					"clue": "The heart of the Physical Education Department, where a variety of activities such as basketball and belly dancing are held.",
-					"answer": "COVEREDCOURTS",
-					"row": 10,
-					"col": 2
-				},
-				"10": {
-					"clue": "The main electric mode of transportation on campus, which helps students get from Point A to Point B.",
-					"answer": "EJEEP",
-					"row": 7,
-					"col": 11
-				}
-			}
-		}
-	}
+  {
+    "date": "August 6, 2025",
+    "theme": "Levelling the Academic Field",
+    "crossword": {
+      "down": {
+        "1": {
+          "clue": "A Facebook group that acts like a guide for students during enlistment season.",
+          "answer": "PROFSTOPICK",
+          "row": 3,
+          "col": 0
+        },
+        "3": {
+          "clue": "A nickname for the extention of 2 ACROSS, known for night meetings, group study sessions, and 24/7 access during finals week.",
+          "answer": "MACCI",
+          "row": 0,
+          "col": 6
+        },
+        "4": {
+          "clue": "Conducted by the Registrar's Office, this process allows students to make adjustments to their enrolled classes.",
+          "answer": "LOADREV",
+          "row": 4,
+          "col": 4
+        },
+        "5": {
+          "clue": "Conducted by the Registrar's Office, this process allows students to make adjustments to their enrolled classes.",
+          "answer": "PIPAC",
+          "row": 6,
+          "col": 2
+        },
+        "7": {
+          "clue": "Home to the Society of Jesus and many Atenean Jesuits.",
+          "answer": "GESU",
+          "row": 9,
+          "col": 7
+        },
+        "8": {
+          "clue": "Do you happen to be an Atenean going to MVP or Faura? Just follow the ___ brick road!",
+          "answer": "RED",
+          "row": 6,
+          "col": 11
+        },
+        "10": {
+          "clue": "Title given to a student who achieves a QPI of 3.35 or higher in a semester.",
+          "answer": "DEANSLISTER",
+          "row": 6,
+          "col": 14
+        }
+      },
+      "across": {
+        "2": {
+          "clue": "The Ateneo is home to plenty of study hubs, be it old or new.",
+          "answer": "RIZALLIBRARY",
+          "row": 4,
+          "col": 0
+        },
+        "6": {
+          "clue": "The heart of the Physical Education Department, where a variety of activities such as basketball and belly dancing are held.",
+          "answer": "COVEREDCOURTS",
+          "row": 10,
+          "col": 2
+        },
+        "10": {
+          "clue": "The main electric mode of transportation on campus, which helps students get from Point A to Point B.",
+          "answer": "EJEEP",
+          "row": 7,
+          "col": 11
+        }
+      }
+    }
+  },
+  {
+    "date": "August 7, 2025",
+    "theme": "Quick-n-Quirky Peer Jargon",
+    "crossword": {
+      "across": {
+        "2": {
+          "clue": "A week-long event where organizations show off their community spirit through fun games and activities.",
+          "answer": "TAMBAYWEEK",
+          "row": 2,
+          "col": 3
+        },
+        "5": {
+          "clue": "Where anonymous confessions, unpopular opinions, and goofy class encounters are posted online. ",
+          "answer": "FREEDOMWALL",
+          "row": 5,
+          "col": 0
+        },
+        "7": {
+          "clue": "Classes with a smoother path to obtaining that sweet letter grade!",
+          "answer": "EASYA",
+          "row": 7,
+          "col": 8
+        },
+        "9": {
+          "clue": "Not a road, not a street, but a bustling hallway connecting Xavier Hall and the Gonzaga Chapel—infamous for its heavy foot traffic. ",
+          "answer": "EDSA",
+          "row": 9,
+          "col": 2
+        },
+        "12": {
+          "clue": "Situated in front of Gate 3, and Gate 3.5, a commercial building that is home to restaurants such as BonChon, Coffee Bean, and other cheap eats!",
+          "answer": "REGISCENTER",
+          "row": 12,
+          "col": 4
+        },
+        "13": {
+          "clue": "An open shed in Zen Garden, which houses many students between classes.",
+          "answer": "DOGHOUSE",
+          "row": 14,
+          "col": 0
+        }
+      },
+      "down": {
+        "1": {
+          "clue": "The hill where eagles are nurtured to lead and grow in excellence.",
+          "answer": "LOYOLAHEIGHTS",
+          "row": 0,
+          "col": 8
+        },
+        "3": {
+          "clue": "A vibrant first-semester tradition where organizations open applications and welcome new members into their communities.",
+          "answer": "RECWEEK",
+          "row": 4,
+          "col": 2
+        },
+        "4": {
+          "clue": "The cafeteria that houses Blue Cafe, where students and teachers grab a quick bite between busy schedules.",
+          "answer": "GONZ",
+          "row": 4,
+          "col": 5
+        },
+        "6": {
+          "clue": "A challenging mode of examination for Core courses, commonly feared by students.",
+          "answer": "ORALS",
+          "row": 5,
+          "col": 12
+        },
+        "8": {
+          "clue": "A peaceful after-school tambayan spot located near the covered courts, where Ateneans go to destress.",
+          "answer": "LST",
+          "row": 8,
+          "col": 4
+        },
+        "10": {
+          "clue": "A term that embodies the Ignatian value of doing more or greater, and striving for greater.",
+          "answer": "MAGIS",
+          "row": 10,
+          "col": 6
+        },
+        "11": {
+          "clue": "An entrepreneurial hub that houses student-owned food stalls, known for its crowd of students and diversity of cuisines!",
+          "answer": "JSEC",
+          "row": 10,
+          "col": 10
+        }
+      }
+    }
+  }
 ]
