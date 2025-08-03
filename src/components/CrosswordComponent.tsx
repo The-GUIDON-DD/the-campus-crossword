@@ -1,17 +1,8 @@
-import { useParams } from "react-router";
-import { useRef, useState } from "react";
-import data from "../data/crosswords.json";
 import Timer from "./Timer.jsx";
-import {
-  CrosswordGrid,
-  DirectionClues,
-  ThemeProvider,
-} from "@jaredreisinger/react-crossword";
+import { CrosswordGrid, DirectionClues } from "@jaredreisinger/react-crossword";
 import "./CrosswordComponent.css";
 
 function CrosswordComponent() {
-  const crosswordRef = useRef(null);
-  const game = data[0].crossword;
   return (
     <>
       <main className="w-auto p-10 pr-5 h-full flex justify-start">

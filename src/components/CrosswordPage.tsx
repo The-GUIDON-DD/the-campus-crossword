@@ -1,12 +1,13 @@
 import { useParams } from "react-router";
 import { useRef, useState } from "react";
 import data from "../data/crosswords.json";
+import CrosswordComponent from "./CrosswordComponent";
 import {
   CrosswordProvider,
   ThemeProvider,
 } from "@jaredreisinger/react-crossword";
 
-function CrosswordComponent() {
+function CrosswordPage() {
   const crosswordRef = useRef(null);
   const game = data[0].crossword;
   return (
@@ -29,4 +30,4 @@ function CrosswordComponent() {
   );
 }
 
-export default CrosswordComponent;
+export default CrosswordPage;
