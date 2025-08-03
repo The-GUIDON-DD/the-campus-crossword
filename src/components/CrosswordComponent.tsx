@@ -1,6 +1,7 @@
-// import { useParams } from "react-router";
-import { useRef } from "react";
+import { useParams } from "react-router";
+import { useRef, useState } from "react";
 import data from "../data/crosswords.json";
+import Timer from "./Timer.jsx";
 import {
   Clue,
   CrosswordGrid,
@@ -16,8 +17,6 @@ import "./CrosswordComponent.css";
 // }
 
 function CrosswordComponent() {
-  const crosswordRef = useRef(null);
-  const game = data[0].crossword;
   // const { year, month, day } = useParams();
 
   // const slugDate = formatDate(month || "", day || "", year || "");
@@ -26,6 +25,8 @@ function CrosswordComponent() {
   //   return <p className="p-2">Crossword not found for {slugDate}.</p>;
   // }
 
+  const crosswordRef = useRef(null);
+  const game = data[0].crossword;
   return (
     <ThemeProvider
       theme={{
@@ -40,8 +41,9 @@ function CrosswordComponent() {
       }}
     >
       <CrosswordProvider data={game} ref={crosswordRef}>
-        <main className="w-auto p-10 pr-5 h-full flex">
-          <div className="w-150">
+        <main className="w-auto p-10 pr-5 h-full flex justify-start">
+          <div className="w-150 ">
+            <Timer />
             <CrosswordGrid />
           </div>
         </main>
