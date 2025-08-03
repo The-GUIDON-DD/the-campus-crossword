@@ -23,22 +23,6 @@ function App() {
           <img src={reactLogo} className="logo react" alt="React logo" />
         </a>
       </div>
-      <button
-        onClick={() => {
-          crosswordRef.current.fillAllAnswers();
-        }}
-      >
-        Fill Crossword
-      </button>
-      <ThemeProvider
-        theme={{
-          allowNonSquare: true,
-        }}
-      >
-        <CrosswordProvider data={data[0].crossword} ref={crosswordRef}>
-          <CrosswordGrid />
-        </CrosswordProvider>
-      </ThemeProvider>
     </>
   );
 }
