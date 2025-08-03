@@ -12,7 +12,7 @@ import {
 
 function CrosswordComponent() {
   const crosswordRef = useRef(null);
-  const currentGame = data[0].crossword;
+
   return (
     <>
       {/* <button onClick={() => { crosswordRef.current.fillAllAnswers() }}>Fill Crossword</button> */}
@@ -28,7 +28,7 @@ function CrosswordComponent() {
           highlightBackground: "#F9DDF4",
         }}
       >
-        <CrosswordProvider data={currentGame} ref={crosswordRef}>
+        <CrosswordProvider data={data[0].crossword} ref={crosswordRef}>
           <main className="w-auto p-10 pr-5 h-full flex">
             <div className="w-150">
               <CrosswordGrid />
