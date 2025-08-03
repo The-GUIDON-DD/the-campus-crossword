@@ -7,20 +7,28 @@ export interface CrosswordAction {
 type UndoStack = CrosswordAction[];
 type RedoStack = CrosswordAction[];
 
-interface UndoState {
+export interface UndoState {
   undos: UndoStack;
   redos: RedoStack;
 }
 
-type UndoActions = "undo" | "redo" | "add guess";
+export type UndoActions = "undo" | "redo" | "add guess";
 
-function undoReducer(
+export const initialUndo = {
+  undos: [],
+  redos: [],
+};
+
+export function undoReducer(
   state: UndoState,
   action: { type: UndoActions; data?: CrosswordAction },
 ) {
   switch (action.type) {
     case "undo": {
-      return { undos: state.undos.slice(1), redos: [undos[0], ...state.redos] };
+      return {
+        undos: state.undos.slice(1),
+        redos: [state.undos[0], ...state.redos],
+      };
     }
     case "redo": {
       return {
