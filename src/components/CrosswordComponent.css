@@ -1,0 +1,15 @@
+.direction {
+  padding: 1em;
+  border: 1px solid black;
+  margin: 1.3em;
+  border-radius: 1em;
+  background-color: #f7f7f7;
+}
+
+.direction > .header {
+  display: none;
+}
+
+.direction > .clue {
+  padding-bottom: 0.5em;
+}
