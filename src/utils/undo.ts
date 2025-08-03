@@ -12,7 +12,7 @@ export interface UndoState {
 export type UndoAction =
   | { type: "undo" }
   | { type: "redo" }
-  | { type: "add guess"; data: string };
+  | { type: "add guess"; data: CrosswordAction };
 
 export const initialUndo: UndoState = {
   undos: [],
