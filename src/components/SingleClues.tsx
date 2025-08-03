@@ -13,16 +13,17 @@ export default function SingleClues() {
     // handleCellClick,
     // handleInputClick,
     // registerFocusHandler,
-    // focused,
+    focused,
     // selectedPosition: { row: focusedRow, col: focusedCol },
     selectedDirection: currentDirection,
     selectedNumber: currentNumber,
   } = useContext(CrosswordContext);
-  console.log();
 
-  return (
-    <div className="w-full h-6 bg-red-500">
+  return focused ? (
+    <div className="w-full  p-2 bg-[#FCD666]">
       {data[0].crossword[currentDirection][currentNumber].clue}
     </div>
+  ) : (
+    <></>
   );
 }
