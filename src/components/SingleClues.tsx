@@ -11,7 +11,7 @@ export default function SingleClues() {
   } = useContext(CrosswordContext);
 
   return focused ? (
-    <div className="w-full  p-2 bg-[#FCD666]">
+    <div className="w-full  p-2 bg-[#FCD666] md:hidden">
       {data[0].crossword[currentDirection][currentNumber].clue}
     </div>
   ) : (
