@@ -4,18 +4,21 @@ import { CrosswordContext } from "@jaredreisinger/react-crossword";
 import ShareResults from "./ShareResults";
 
 function ClosingPage({ goToShare }) {
+  function getClosingMessage() {
+    if (getDay() < 2) {
+      return `That's a wrap for Day ${getDay() + 1} of the: The Campus Crossword. You've unlocked key terms that are commonly used in both academic and campus slang. Now you are one step closer to mastering the Atenean slang! Comeback tomorrow for a new crossword to challenge your skills and put your knowledge to the test.`;
+    } else {
+      return `Congratulations! You have officially completed the final day of The Campus Crossword. Along the way, you’ve likely picked up some valuable terms and common slang used by fellow Ateneans that you may or may not already know! Despite the jitters and uncertainty a new academic year brings, you’re now ready to take on another year with lingo that you can rock on campus!`;
+    }
+  }
   return (
     <div className="flex flex-col justify-center items-center min-h-screen">
       <div className="flex gap-5 text-black text-left border-2 border-[#FCD666] rounded-2xl">
         <div className="bg-[#FCD666] rounded-xl px-25 py-15 gap-2 flex flex-col items-left m-4 w-200 shadow-sm text-center">
-          <p className="font-bold mb-8 text-4xl">Good job, Atenean!</p>
-          <p className="text-[1.75rem]">
-            That's a wrap for Day 1 of the: The Campus Crossword. You've
-            unlocked key terms that are commonly used in both academic and
-            campus slang. Now you are one step closer to mastering the Atenean
-            slang! Comeback tomorrow for a new crossword to challenge your
-            skills and put your knowledge to the test.
-          </p>
+          {getDay() < 2 && (
+            <p className="font-bold mb-8 text-4xl">Good job, Atenean!</p>
+          )}
+          <p className="text-[1.75rem]">{getClosingMessage()}</p>
         </div>
       </div>
       <button
