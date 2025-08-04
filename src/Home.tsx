@@ -21,17 +21,15 @@ export default function Home() {
         </p>
       </section>
       <section className="flex flex-col mt-5 gap-2">
-        <Link to="/">
-          <p
-            onClick={() => setShowModal(true)}
-            className="bg-primary text-white py-1 px-5 rounded-sm"
-          >
-            How to Play
-          </p>
-          {showModal && (
-            <CrosswordInstructions onClose={() => setShowModal(false)} />
-          )}
-        </Link>
+        <button
+          onClick={() => setShowModal(true)}
+          className="bg-primary text-white py-1 px-5 rounded-sm w-full"
+        >
+          How to Play
+        </button>
+        {showModal && (
+          <CrosswordInstructions onClose={() => setShowModal(false)} />
+        )}
         <Link to="/">
           <p className="bg-primary text-white py-1 px-5 rounded-sm">
             Play Today's Crossword
