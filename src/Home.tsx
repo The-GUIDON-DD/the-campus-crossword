@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { Link } from "react-router";
-// import CrosswordInstructions from "./components/CrosswordInstructions";
+import CrosswordInstructions from "./components/CrosswordInstructions";
 
 export default function Home() {
   const [showModal, setShowModal] = useState(false);
@@ -21,14 +21,16 @@ export default function Home() {
         </p>
       </section>
       <section className="flex flex-col mt-5 gap-2">
-        <Link to="/instructions">
+        <Link to="/">
           <p
-            // onClick={() => setShowModal(true)}
+            onClick={() => setShowModal(true)}
             className="bg-primary text-white py-1 px-5 rounded-sm"
           >
             How to Play
           </p>
-          {/* {showModal && <CrosswordInstructions onClose={() => setShowModal(false)}/>} */}
+          {showModal && (
+            <CrosswordInstructions onClose={() => setShowModal(false)} />
+          )}
         </Link>
         <Link to="/">
           <p className="bg-primary text-white py-1 px-5 rounded-sm">
