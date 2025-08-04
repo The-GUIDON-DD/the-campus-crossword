@@ -72,3 +72,7 @@ button:focus-visible {
     color: #747bff;
   }
 }
+
+.clue {
+  padding: 10px;
+}
