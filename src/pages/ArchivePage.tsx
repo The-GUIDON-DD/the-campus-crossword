@@ -23,15 +23,13 @@ export default function ArchivePage() {
         ))}
       </section>
       <button
-        onClick={() => setShowModal(true)}
+        onClick={() => setShowModal(!showModal)}
         className="w-xs bg-primary text-white py-1 px-2 rounded-sm"
       >
         How to Play
       </button>
       {showModal && (
-        <div className="absolute inset-0 z-10">
-          <CrosswordInstructions onClose={() => setShowModal(false)} />
-        </div>
+        <CrosswordInstructions onClose={() => setShowModal(false)} />
       )}
     </section>
   );
