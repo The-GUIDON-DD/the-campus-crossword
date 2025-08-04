@@ -14,14 +14,14 @@ const Timer = forwardRef(function Timer(props, ref) {
       }, 1000);
     }
 
-    if (isPaused) {
+    if (isPaused && interval) {
       clearInterval(interval);
     }
 
     return () => clearInterval(interval);
   }, [isActive, isPaused, timer]);
 
-  function formatTime(ticks) {
+  function formatTime(ticks: number) {
     const min = Math.floor(ticks / 60);
     const sec = ticks % 60;
     const minPadded = `${min}`.padStart(2, "0");
