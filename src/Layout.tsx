@@ -9,7 +9,8 @@ export default function Layout() {
       <footer className="fixed bottom-0 hidden lg:flex items-center pl-4 w-screen h-8 bg-linear-to-l from-[rgba(252,214,102,0.82)] to-primary to-99%">
         <p className="text-white">
           Written by Bree Bernabe and Alekxie Castaños, Designed by Shami
-          Sawalha, Developed by Paige Carbonell, Cheska Huang, and Abby Montayre
+          Sawalha, Developed by Paige Carbonell, Cheska Huang, Waleed Lugod, and
+          Abby Montayre
         </p>
       </footer>
     </>
