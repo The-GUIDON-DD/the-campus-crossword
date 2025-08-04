@@ -29,7 +29,7 @@ export default function SingleClues() {
   }
 
   return focused ? (
-    <div className="w-full p-2 bg-[#FCD666] flex gap-4 md:hidden">
+    <div className="w-full p-2 bg-[#FCD666] flex justify-center gap-4 md:hidden">
       <img
         src="/assets/chevron-right.svg"
         alt=""
@@ -38,6 +38,7 @@ export default function SingleClues() {
           handleQuestionChange("prev");
         }}
       />
+      {currentNumber}-{currentDirection}:{" "}
       {data[0].crossword[currentDirection][currentNumber].clue}
       <img
         src="/assets/chevron-right.svg"
