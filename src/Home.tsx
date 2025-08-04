@@ -10,7 +10,7 @@ export default function Home() {
       <section className="size-full flex flex-col px-25 py-2 items-center justify-center">
         <img className="w-0.8 mb-5" src="/assets/Logo.svg" alt="" />
         <img className="w-0.8" src="/assets/title.svg" alt="" />
-        <section className="flex flex-col w-lg gap-4">
+        <section className="flex flex-col text-center w-lg gap-4">
           <p>Hey Ateneans!</p>
           <p>
             Adapting to a diverse environment while catching up with school
@@ -26,19 +26,19 @@ export default function Home() {
         <section className="flex flex-col mt-5 gap-2 relative">
           <button
             onClick={() => setShowModal(true)}
-            className="bg-primary text-white py-1 px-5 rounded-sm w-full"
+            className="bg-primary text-white text-center py-1 px-5 rounded-sm w-full"
           >
             How to Play
           </button>
           {getDay() < 3 && (
             <Link to={`/game/${getDay()}`}>
-              <p className="bg-primary text-white py-1 px-5 rounded-sm">
+              <p className="bg-primary text-white text-center py-1 px-5 rounded-sm">
                 Play Today's Crossword
               </p>
             </Link>
           )}
           <Link to="/archives">
-            <p className="bg-primary text-white py-1 px-5 rounded-sm">
+            <p className="bg-primary text-white text-center py-1 px-5 rounded-sm">
               See All Games
             </p>
           </Link>
