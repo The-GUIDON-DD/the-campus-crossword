@@ -6,7 +6,7 @@ import SingleClues from "./SingleClues.js";
 function CrosswordComponent() {
   return (
     <>
-      <main className="w-auto p-10 pr-5 h-full flex justify-start">
+      <main className="w-auto h-full p-4 md:p-10 md:pr-5 flex justify-start">
         <div className="w-150 ">
           <Timer />
           <CrosswordGrid />
