@@ -1,6 +1,9 @@
+import { useState } from "react";
 import { Link } from "react-router";
+import CrosswordInstructions from "./components/CrosswordInstructions";
 
 export default function Home() {
+  const [showModal, setShowModal] = useState(false);
   return (
     <section className="flex flex-col px-25 py-10 items-center justify-center">
       <img className="w-0.8" src="/assets/title.svg" alt="" />
