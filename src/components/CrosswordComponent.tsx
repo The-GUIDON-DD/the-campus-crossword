@@ -11,6 +11,9 @@ function CrosswordComponent() {
           <Timer />
           <CrosswordGrid />
           <SingleClues />
+          <button className="bg-[var(--color-primary)] mt-10 text-white w-60">
+            Submit
+          </button>
         </div>
       </main>
       <aside className="w-1/2 text-left p-10 h-full flex-row hidden md:flex">

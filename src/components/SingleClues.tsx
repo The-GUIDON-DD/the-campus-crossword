@@ -33,7 +33,7 @@ export default function SingleClues() {
       <img
         src="/assets/chevron-right.svg"
         alt=""
-        className="scale-x-[-1] cursor-pointer"
+        className={`scale-x-[-1] cursor-pointer`}
         onClick={() => {
           handleQuestionChange("prev");
         }}
