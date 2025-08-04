@@ -1,14 +1,14 @@
 function CrosswordInstructions({ onClose }) {
   return (
     <>
-      <div className="flex justify-center">
-        <div className="flex-col gap-5 text-black text-left border-2 border-[#FCD666] rounded-3xl">
-          <div className="bg-[#FCD666] rounded-2xl px-10 py-10 gap-2 flex flex-col items-left m-4 w-170 shadow-sm relative">
+      <div className="absolute inset-0 flex justify-center items-center">
+        <div className="flex-col gap-5 text-black text-left border-2 border-[#FCD666] rounded-3xl transform scale-75 -translate-y-30">
+          <div className="bg-[#FCD666] rounded-2xl px-10 py-10 flex flex-col items-left m-4 w-170 shadow-sm relative">
             <img
               onClick={onClose}
               src="/assets/close.svg"
               alt="Close"
-              className="w-7 h-7 absolute top-5 right-5"
+              className="w-7 h-7 absolute top-5 right-5 cursor-pointer"
             />
             <h2 className="text-[24px] font-bold">How to Play</h2>
             <p className="text-base mb-5">

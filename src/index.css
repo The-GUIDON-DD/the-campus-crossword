@@ -50,6 +50,7 @@ h1 {
 }
 
 button:hover {
+  cursor: pointer;
   border-color: #646cff;
 }
 
@@ -66,9 +67,5 @@ button:focus-visible {
 
   a:hover {
     color: #747bff;
-  }
-
-  button {
-    background-color: #f9f9f9;
   }
 }
