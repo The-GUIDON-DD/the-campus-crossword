@@ -2,8 +2,8 @@ import { useImperativeHandle, useState, useEffect, forwardRef } from "react";
 
 const Timer = forwardRef(function Timer(props, ref) {
   const [timer, setTimer] = useState(0);
-  const [isActive, setActive] = useState(false);
-  const [isPaused, setPaused] = useState(true);
+  const [isActive, setActive] = useState(true);
+  const [isPaused, setPaused] = useState(false);
 
   useEffect(() => {
     let interval = null;

@@ -5,7 +5,7 @@ import { CrosswordContext } from "@jaredreisinger/react-crossword";
 import { Link } from "react-router";
 
 export default function CrosswordHeader() {
-  const [timerOn, setTimer] = useState(false);
+  const [timerOn, setTimer] = useState(true);
   const timerRef = useRef(null);
   const crosswordContext = useContext(CrosswordContext);
 
@@ -46,7 +46,7 @@ export default function CrosswordHeader() {
   }
 
   return (
-    <header className="crossword-header flex flex-row justify-between items-stretch w-10/12 h-[50px] border-y-1 border-black px-5">
+    <header className="crossword-header flex flex-row justify-between items-stretch w-full mt-5 h-[50px] border-y-1 border-black px-5">
       <section className="timer flex flex-row gap-2 h-full items-center">
         <button onClick={toggleTime}>
           {timerOn ? <IoMdPause /> : <IoMdPlay />}
