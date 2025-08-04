@@ -2,9 +2,9 @@ import { Link } from "react-router";
 
 export default function Home() {
   return (
-    <section className="flex flex-col px-25 py-10 items-center justify-center">
-      <img className="w-0.8" src="/assets/title.svg" alt="" />
-      <section className="flex flex-col w-lg gap-4">
+    <section className="flex flex-col px-10 lg:px-25 py-10 items-center justify-center">
+      <img className="" src="/assets/title.svg" alt="" />
+      <section className="flex flex-col max-w-lg gap-4">
         <p>Hey Ateneans!</p>
         <p>
           Adapting to a diverse environment while catching up with school lingo
