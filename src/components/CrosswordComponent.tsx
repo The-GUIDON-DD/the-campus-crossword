@@ -3,13 +3,13 @@ import "./CrosswordComponent.css";
 
 function CrosswordComponent() {
   return (
-    <>
-      <main className="w-auto p-10 pr-5 h-full flex justify-start">
-        <div className="w-150 ">
+    <div className="flex flex-row">
+      <main className="w-1/2 p-10 pr-5 justify-start">
+        <div className="w-full">
           <CrosswordGrid />
         </div>
       </main>
-      <aside className="w-1/2 text-left p-10 h-full flex flex-row">
+      <aside className="w-1/2 text-left p-10 flex flex-row">
         <div className="flex flex-col">
           <h2 className="font-bold pl-5 text-2xl mb-1">Across</h2>
           <DirectionClues direction="across" />
@@ -19,7 +19,7 @@ function CrosswordComponent() {
           <DirectionClues direction="down" />
         </div>
       </aside>
-    </>
+    </div>
   );
 }
 
