@@ -70,83 +70,89 @@
     }
   },
   {
-    "date": "August 8, 2025",
-    "theme": "Conversation Starters 101",
+    "date": "August 7, 2025",
+    "theme": "Quick-n-Quirky Peer Jargon",
     "crossword": {
       "across": {
-        "1": {
-          "clue": " Not a limb, not the torso, but the arm that supports students through responsible governance.",
-          "answer": "SANGGU",
-          "row": 6,
-          "col": 13
-        },
-        "4": {
-          "clue": "A highly anticipated annual event held in October that showcases boundless love, school pride, and local talent.",
-          "answer": "ONEBIGPRIDE",
-          "row": 11,
-          "col": 2
+        "2": {
+          "clue": "A week-long event where organizations show off their community spirit through fun games and activities.",
+          "answer": "TAMBAYWEEK",
+          "row": 2,
+          "col": 3
         },
         "5": {
-          "clue": "A premier project by Ateneo BOx, with the main event being a concert-for-a-cause aimed at animal welfare awareness in the Philippines.",
-          "answer": "LOVEBOX",
-          "row": 2,
-          "col": 11
+          "clue": "Where anonymous confessions, unpopular opinions, and goofy class encounters are posted online. ",
+          "answer": "FREEDOMWALL",
+          "row": 5,
+          "col": 0
         },
-        "11": {
-          "clue": "The SocSci building’s nest of funky bean bags for sleepy Ateneans.",
-          "answer": "BLUESNOOZE",
+        "7": {
+          "clue": "Classes with a smoother path to obtaining that sweet letter grade!",
+          "answer": "EASYA",
           "row": 7,
+          "col": 8
+        },
+        "9": {
+          "clue": "Not a road, not a street, but a bustling hallway connecting Xavier Hall and the Gonzaga Chapel—infamous for its heavy foot traffic. ",
+          "answer": "EDSA",
+          "row": 9,
+          "col": 2
+        },
+        "12": {
+          "clue": "Situated in front of Gate 3, and Gate 3.5, a commercial building that is home to restaurants such as BonChon, Coffee Bean, and other cheap eats!",
+          "answer": "REGISCENTER",
+          "row": 12,
+          "col": 4
+        },
+        "13": {
+          "clue": "An open shed in Zen Garden, which houses many students between classes.",
+          "answer": "DOGHOUSE",
+          "row": 14,
           "col": 0
         }
       },
       "down": {
-        "2": {
-          "clue": "An archetype born and bred in blue, one who carries the Magis tradition since prep until college!",
-          "answer": "HOMEGROWN",
-          "row": 1,
-          "col": 7
+        "1": {
+          "clue": "The hill where eagles are nurtured to lead and grow in excellence.",
+          "answer": "LOYOLAHEIGHTS",
+          "row": 0,
+          "col": 8
         },
         "3": {
-          "clue": "The common WiFi used by students and guests on campus that is  known for its monthly password switch-ups!",
-          "answer": "GUESTONE",
-          "row": 6,
-          "col": 16
+          "clue": "A vibrant first-semester tradition where organizations open applications and welcome new members into their communities.",
+          "answer": "RECWEEK",
+          "row": 4,
+          "col": 2
+        },
+        "4": {
+          "clue": "The cafeteria that houses Blue Cafe, where students and teachers grab a quick bite between busy schedules.",
+          "answer": "GONZ",
+          "row": 4,
+          "col": 5
         },
         "6": {
-          "clue": "A busy yet not-so-well-known area situated between Red Brick Road and Zen Garden! This is either bustling with art and sticker pop-up stalls or a clean walkway to serve as a handy shortcut to class!",
-          "answer": "LSPROMENADE",
-          "row": 2,
-          "col": 11
+          "clue": "A challenging mode of examination for Core courses, commonly feared by students.",
+          "answer": "ORALS",
+          "row": 5,
+          "col": 12
         },
-        "7": {
-          "clue": "A digital academic hub used by all Ateneans, which houses everything about you as a student. Known for being a buzzword during early enlistment and its unpredictable crashes.",
-          "answer": "AISIS",
+        "8": {
+          "clue": "A peaceful after-school tambayan spot located near the covered courts, where Ateneans go to destress.",
+          "answer": "LST",
+          "row": 8,
+          "col": 4
+        },
+        "10": {
+          "clue": "A term that embodies the Ignatian value of doing more or greater, and striving for greater.",
+          "answer": "MAGIS",
           "row": 10,
           "col": 6
         },
-        "8": {
-          "clue": "A beloved campus figure who has remained in the hearts of many through her warm words and countless paper copies.",
-          "answer": "ATEALMA",
-          "row": 0,
-          "col": 14
-        },
-        "9": {
-          "clue": "The famous sports association that hosts tournaments and builds school rivalries or athletic politics.",
-          "answer": "UAAP",
-          "row": 6,
-          "col": 18
-        },
-        "10": {
-          "clue": "A popular path situated comfortably between Faura Hall and Horacio De Orata that is filled with benches, trees, and a handful of lovers.",
-          "answer": "LOVERSLANE",
-          "row": 2,
-          "col": 4
-        },
-        "12": {
-          "clue": "The beloved furry friends of the campus. Beware of them as they can steal your heart and food!'",
-          "answer": "CATENEAN",
-          "row": 2,
-          "col": 9
+        "11": {
+          "clue": "An entrepreneurial hub that houses student-owned food stalls, known for its crowd of students and diversity of cuisines!",
+          "answer": "JSEC",
+          "row": 10,
+          "col": 10
         }
       }
     }
