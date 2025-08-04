@@ -62,7 +62,7 @@ function CrosswordPage() {
           textColor: "#444444",
           numberColor: "#444444",
           focusBackground: "#D988CA",
-          highlightBackground: "#F9DDF4",
+          highlightBackground: "rgba(249,221,244,0.95)",
         }}
       >
         <section className="w-full px-18">
