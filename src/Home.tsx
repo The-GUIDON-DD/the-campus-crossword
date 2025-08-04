@@ -20,16 +20,13 @@ export default function Home() {
           know our Blue-lingo?
         </p>
       </section>
-      <section className="flex flex-col mt-5 gap-2">
+      <section className="flex flex-col mt-5 gap-2 relative">
         <button
           onClick={() => setShowModal(true)}
           className="bg-primary text-white py-1 px-5 rounded-sm w-full"
         >
           How to Play
         </button>
-        {showModal && (
-          <CrosswordInstructions onClose={() => setShowModal(false)} />
-        )}
         <Link to="/">
           <p className="bg-primary text-white py-1 px-5 rounded-sm">
             Play Today's Crossword
@@ -40,6 +37,11 @@ export default function Home() {
             See All Games
           </p>
         </Link>
+        {showModal && (
+          <div className="absolute inset-0 z-10">
+            <CrosswordInstructions onClose={() => setShowModal(false)} />
+          </div>
+        )}
       </section>
     </section>
   );
