@@ -39,7 +39,7 @@ function CrosswordPage() {
       }}
     >
       <CrosswordProvider data={game} ref={crosswordRef}>
-        <CrosswordComponent />
+        <CrosswordComponent crosswordData={game} />
       </CrosswordProvider>
     </ThemeProvider>
   );
