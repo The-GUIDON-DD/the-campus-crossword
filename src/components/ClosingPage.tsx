@@ -1,4 +1,9 @@
-function ClosingPage() {
+import { useContext, useState } from "react";
+import { getDay } from "../utils/utils";
+import { CrosswordContext } from "@jaredreisinger/react-crossword";
+import ShareResults from "./ShareResults";
+
+function ClosingPage({ goToShare }) {
   return (
     <div className="flex flex-col justify-center items-center min-h-screen">
       <div className="flex gap-5 text-black text-left border-2 border-[#FCD666] rounded-2xl">
@@ -13,11 +18,45 @@ function ClosingPage() {
           </p>
         </div>
       </div>
-      <button className="bg-primary text-white py-1 rounded-sm mt-12 w-60">
+      <button
+        onClick={goToShare}
+        className="bg-primary text-white py-1 rounded-sm mt-12 w-60"
+      >
         View Score
       </button>
     </div>
   );
 }
 
-export default ClosingPage;
+function CloseShare() {
+  const [page, setPage] = useState("close");
+
+  const day = getDay();
+  const crosswordContext = useContext(CrosswordContext);
+
+  function getScore() {
+    const guesses = crosswordContext.clues;
+    let correct = 0;
+    for (const direction of Object.keys(guesses)) {
+      for (const clue of guesses[direction]) {
+        if (clue.correct) {
+          correct += 1;
+        }
+      }
+    }
+
+    return correct;
+  }
+
+  function goToShare() {
+    setPage("share");
+  }
+
+  if (page == "close") {
+    return <ClosingPage goToShare={goToShare} />;
+  } else {
+    return <ShareResults day={day + 1} score={getScore()} />;
+  }
+}
+
+export default CloseShare;
