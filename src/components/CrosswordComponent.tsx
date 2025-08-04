@@ -1,4 +1,3 @@
-import Timer from "./Timer.jsx";
 import { CrosswordGrid, DirectionClues } from "@jaredreisinger/react-crossword";
 import "./CrosswordComponent.css";
 
@@ -7,7 +6,6 @@ function CrosswordComponent() {
     <>
       <main className="w-auto p-10 pr-5 h-full flex justify-start">
         <div className="w-150 ">
-          <Timer />
           <CrosswordGrid />
         </div>
       </main>
