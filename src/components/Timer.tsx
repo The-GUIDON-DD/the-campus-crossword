@@ -2,8 +2,8 @@ import { useImperativeHandle, useState, useEffect, forwardRef } from "react";
 
 const Timer = forwardRef(function Timer(props, ref) {
   const [timer, setTimer] = useState(0);
-  const [isActive, setActive] = useState(false);
-  const [isPaused, setPaused] = useState(true);
+  const [isActive, setActive] = useState(true);
+  const [isPaused, setPaused] = useState(false);
 
   useEffect(() => {
     let interval = null;
@@ -14,14 +14,14 @@ const Timer = forwardRef(function Timer(props, ref) {
       }, 1000);
     }
 
-    if (isPaused) {
+    if (isPaused && interval) {
       clearInterval(interval);
     }
 
     return () => clearInterval(interval);
   }, [isActive, isPaused, timer]);
 
-  function formatTime(ticks) {
+  function formatTime(ticks: number) {
     const min = Math.floor(ticks / 60);
     const sec = ticks % 60;
     const minPadded = `${min}`.padStart(2, "0");
