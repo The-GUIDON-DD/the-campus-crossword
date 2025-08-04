@@ -1,9 +1,6 @@
-import { useState } from "react";
 import { Link } from "react-router";
-import CrosswordInstructions from "./components/CrosswordInstructions";
 
 export default function Home() {
-  const [showModal, setShowModal] = useState(false);
   return (
     <section className="flex flex-col px-25 py-10 items-center justify-center">
       <img className="w-0.8" src="/assets/title.svg" alt="" />
@@ -21,15 +18,11 @@ export default function Home() {
         </p>
       </section>
       <section className="flex flex-col mt-5 gap-2">
-        <button
-          onClick={() => setShowModal(true)}
-          className="bg-primary text-white py-1 px-5 rounded-sm w-full"
-        >
-          How to Play
-        </button>
-        {showModal && (
-          <CrosswordInstructions onClose={() => setShowModal(false)} />
-        )}
+        <Link to="/instructions">
+          <p className="bg-primary text-white py-1 px-5 rounded-sm">
+            How to Play
+          </p>
+        </Link>
         <Link to="/">
           <p className="bg-primary text-white py-1 px-5 rounded-sm">
             Play Today's Crossword
