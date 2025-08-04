@@ -65,16 +65,14 @@ function CrosswordPage() {
           highlightBackground: "#F9DDF4",
         }}
       >
-        <CrosswordProvider data={game} ref={crosswordRef}>
-          <section className="w-full px-18">
-            <CrosswordHeader
-              timerRef={timerRef}
-              timerOn={timerOn}
-              toggleTime={toggleTime}
-            />
-            <CrosswordComponent crosswordData={game} />
-          </section>
-        </CrosswordProvider>
+        <section className="w-full px-18">
+          <CrosswordHeader
+            timerRef={timerRef}
+            timerOn={timerOn}
+            toggleTime={toggleTime}
+          />
+          <CrosswordComponent />
+        </section>
       </ThemeProvider>
     </>
   );
