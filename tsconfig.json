@@ -8,5 +8,7 @@
       "path": "./tsconfig.node.json"
     }
   ],
-  "strict": false
+  "compilerOptions": {
+    "strict": false
+  }
 }
