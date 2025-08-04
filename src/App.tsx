@@ -1,5 +1,4 @@
-import { useRef, useState } from "react";
-import reactLogo from "./assets/react.svg";
+import { useRef } from "react";
 import data from "./data/crosswords.json";
 import "./App.css";
 
@@ -16,7 +15,9 @@ function App() {
     <>
       <button
         onClick={() => {
-          crosswordRef.current.fillAllAnswers();
+          if (crosswordRef.current) {
+            crosswordRef.current.fillAllAnswers();
+          }
         }}
       >
         Fill Crossword

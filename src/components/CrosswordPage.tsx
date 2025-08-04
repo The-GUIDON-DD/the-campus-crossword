@@ -2,15 +2,11 @@ import { useParams } from "react-router";
 import { useRef, useState } from "react";
 import data from "../data/crosswords.json";
 import CrosswordComponent from "./CrosswordComponent";
-import {
-  CrosswordProvider,
-  ThemeProvider,
-} from "@jaredreisinger/react-crossword";
+import { ThemeProvider } from "@jaredreisinger/react-crossword";
 import CrosswordHeader from "./CrosswordHeader";
 import PausedModal from "./PausedModal";
 
 function CrosswordPage() {
-  const crosswordRef = useRef(null);
   const timerRef = useRef(null);
   const [timerOn, setTimer] = useState(true);
   const { gameIndex } = useParams();
@@ -47,8 +43,6 @@ function CrosswordPage() {
       </div>
     );
   }
-
-  const game = data[index].crossword;
 
   return (
     <>
