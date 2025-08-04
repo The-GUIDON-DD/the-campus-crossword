@@ -6,6 +6,7 @@ import {
   CrosswordProvider,
   ThemeProvider,
 } from "@jaredreisinger/react-crossword";
+import CrosswordHeader from "./CrosswordHeader";
 
 function CrosswordPage() {
   const crosswordRef = useRef(null);
@@ -39,7 +40,10 @@ function CrosswordPage() {
       }}
     >
       <CrosswordProvider data={game} ref={crosswordRef}>
-        <CrosswordComponent crosswordData={game} />
+        <section className="w-10/12">
+          <CrosswordHeader />
+          <CrosswordComponent crosswordData={game} />
+        </section>
       </CrosswordProvider>
     </ThemeProvider>
   );
