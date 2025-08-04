@@ -1,3 +1,9 @@
+import { configureStore } from "@reduxjs/toolkit";
+
+export const undoStore = configureStore({
+  reducer: {},
+});
+
 type ClueDataType = {
   [index: string]: {
     clue: string;
