@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { Link } from "react-router";
 import CrosswordInstructions from "./components/CrosswordInstructions";
+import { getDay } from "./utils/utils";
 
 export default function Home() {
   const [showModal, setShowModal] = useState(false);
@@ -29,11 +30,13 @@ export default function Home() {
           >
             How to Play
           </button>
-          <Link to="/">
-            <p className="bg-primary text-white py-1 px-5 rounded-sm">
-              Play Today's Crossword
-            </p>
-          </Link>
+          {getDay() < 3 && (
+            <Link to={`/game/${getDay()}`}>
+              <p className="bg-primary text-white py-1 px-5 rounded-sm">
+                Play Today's Crossword
+              </p>
+            </Link>
+          )}
           <Link to="/archives">
             <p className="bg-primary text-white py-1 px-5 rounded-sm">
               See All Games
