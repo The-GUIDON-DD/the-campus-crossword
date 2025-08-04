@@ -1,4 +1,12 @@
-export default function DayCard({ day, theme, icon }) {
+export default function DayCard({
+  day,
+  theme,
+  icon,
+}: {
+  day: number;
+  theme: string;
+  icon: string;
+}) {
   return (
     <article className="size-full rounded-2xl border-2 border-accent p-5">
       <div className="text-black size-full bg-accent rounded-lg shadow-md p-12">
