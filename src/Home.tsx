@@ -5,7 +5,8 @@ import CrosswordInstructions from "./components/CrosswordInstructions";
 export default function Home() {
   const [showModal, setShowModal] = useState(false);
   return (
-    <section className="flex flex-col px-25 py-10 items-center justify-center">
+    <section className="size-full flex flex-col px-25 py-2 items-center justify-center">
+      <img className="w-0.8 mb-5" src="/assets/Logo.svg" alt="" />
       <img className="w-0.8" src="/assets/title.svg" alt="" />
       <section className="flex flex-col w-lg gap-4">
         <p>Hey Ateneans!</p>
