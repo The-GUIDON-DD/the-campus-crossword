@@ -8,6 +8,7 @@ import CrosswordPage from "./components/CrosswordPage.tsx";
 import ArchivePage from "./pages/ArchivePage.tsx";
 import ClosingLayout from "./ClosingLayout.tsx";
 import CloseShare from "./components/ClosingPage.tsx";
+import CrosswordLayout from "./CrosswordLayout.tsx";
 
 createRoot(document.getElementById("root")!).render(
   <StrictMode>
@@ -16,7 +17,9 @@ createRoot(document.getElementById("root")!).render(
         <Route path="/" element={<Layout />}>
           <Route index element={<Home />} />
           <Route path="archives" element={<ArchivePage />} />
-          <Route path="game/:gameIndex" element={<CrosswordPage />} />
+        </Route>
+        <Route path="game/:gameIndex" element={<CrosswordLayout />}>
+          <Route index element={<CrosswordPage />} />
         </Route>
         <Route path="game/:gameIndex/close" element={<ClosingLayout />}>
           <Route index element={<CloseShare />} />
