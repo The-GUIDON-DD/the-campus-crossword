@@ -12,7 +12,7 @@ export function clearWord(
   day: number,
   direction: string,
   clue: string,
-  setGuess: (row: number, col: number, guess: string) => any,
+  setGuess: (row: number, col: number, guess: string) => void,
 ) {
   console.log(day, direction, clue);
   const selectedClue = data[day]["crossword"][direction][clue];
