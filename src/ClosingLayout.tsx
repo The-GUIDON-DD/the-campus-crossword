@@ -1,19 +1,24 @@
 import { CrosswordProvider } from "@jaredreisinger/react-crossword";
-import { Outlet } from "react-router";
+import { Outlet, useParams } from "react-router";
 import data from "./data/crosswords.json";
-import { useRef } from "react";
-import dayjs from "dayjs";
+import { useEffect, useRef } from "react";
 import { IconContext } from "react-icons";
 import { FiInstagram } from "react-icons/fi";
 import { FaFacebookF } from "react-icons/fa";
 import { FaXTwitter, FaTiktok } from "react-icons/fa6";
+import { getDay } from "./utils/utils";
+import { useNavigate } from "react-router";
 
 export default function ClosingLayout() {
+  const navigate = useNavigate();
   const crosswordRef = useRef(null);
-  const day = dayjs().isBefore(dayjs("2025-08-05"))
-    ? 0
-    : dayjs().diff(dayjs("2025-08-05"), "day");
-  const game = data[day].crossword;
+  const { gameIndex } = useParams();
+  const game = data[gameIndex].crossword;
+  useEffect(() => {
+    if (getDay() < parseInt(gameIndex)) {
+      navigate("/");
+    }
+  }, []);
   return (
     <CrosswordProvider data={game} ref={crosswordRef}>
       <div className="w-full h-dvh flex flex-col gap-0">
