@@ -1,9 +1,3 @@
-import { configureStore } from "@reduxjs/toolkit";
-
-export const undoStore = configureStore({
-  reducer: {},
-});
-
 type ClueDataType = {
   [index: string]: {
     clue: string;
@@ -29,9 +23,13 @@ export function generateInitialCrosswordState(
   data: CrosswordType,
 ): CrosswordState {
   const state: CrosswordState = {};
+  console.log(data);
   for (const downNumber in data["down"]) {
     const clueData = data["down"][downNumber];
     for (let i = 0; i < clueData["answer"].length; i++) {
+      if (!(clueData["row"] + i in state)) {
+        state[clueData["row"] + i] = {};
+      }
       state[clueData["row"] + i][clueData["col"]] = "";
     }
   }
@@ -39,6 +37,9 @@ export function generateInitialCrosswordState(
   for (const acrossNumber in data["across"]) {
     const clueData = data["across"][acrossNumber];
     for (let i = 0; i < clueData["answer"].length; i++) {
+      if (!(clueData["row"] + i in state)) {
+        state[clueData["row"] + i] = {};
+      }
       state[clueData["row"]][clueData["col"] + i] = "";
     }
   }
