@@ -6,10 +6,11 @@ export default function Home() {
     <>
       <section className="size-full flex justify-end items-center">
         <section className="h-full w-7/12 flex flex-col items-center justify-center text-white text-center">
-          <h1 className="uppercase font-display text-9xl text-shadow-[0_2px_15px_rgba(8,25,63,0.3)] font-bold">
+          <img src="/assets/LogoLongWhite.svg" alt="" />
+          <h1 className="uppercase font-display text-9xl text-shadow-[0_2px_15px_rgba(8,25,63,0.3)] font-semibold">
             BLUE-LINGO
           </h1>
-          <h2 className="capitalize font-display text-5xl text-shadow-[0_2px_15px_rgba(8,25,63,0.3)] font-semibold">
+          <h2 className="capitalize font-display text-5xl text-shadow-[0_2px_15px_rgba(8,25,63,0.3)] font-medium">
             The Campus Crossword
           </h2>
           <section className="mt-5 w-8/12 flex flex-col items-center gap-4 text-center font-footer text-shadow-[0_2px_15px_rgba(8,25,63,0.3)]">
