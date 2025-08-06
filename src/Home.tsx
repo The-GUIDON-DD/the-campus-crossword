@@ -6,7 +6,7 @@ export default function Home() {
     <>
       <section className="size-full flex justify-center md:justify-end items-center">
         <section className="h-full w-full md:w-7/12 flex flex-col items-center justify-center text-white text-center">
-          <img src="/assets/LogoLongWhite.svg" alt="" />
+          <img src="/assets/LogoLight.svg" alt="" />
           <h1 className="uppercase font-display text-7xl text-center text-shadow-[0_2px_15px_rgba(8,25,63,0.3)] font-medium">
             BLUE-LINGO
           </h1>
