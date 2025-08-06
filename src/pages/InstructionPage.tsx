@@ -3,7 +3,7 @@ import CrosswordInstructions from "../components/CrosswordInstructions";
 export default function InstructionPage() {
   return (
     <>
-      <section className="size-full flex flex-col px-25 py-2 items-end justify-center">
+      <section className="size-full flex flex-col items-end justify-center">
         <section className="h-full w-7/12 flex flex-col items-center justify-center text-white text-center">
           <img src="/assets/LogoLongWhite.svg" alt="" />
           <h1 className="uppercase font-display text-9xl text-shadow-[0_2px_15px_rgba(8,25,63,0.3)] font-medium">
@@ -12,7 +12,7 @@ export default function InstructionPage() {
           <h2 className="capitalize font-display text-5xl text-shadow-[0_2px_15px_rgba(8,25,63,0.3)] font-medium">
             The Campus Crossword
           </h2>
-          <section>
+          <section className="text-left">
             <CrosswordInstructions />
           </section>
         </section>
