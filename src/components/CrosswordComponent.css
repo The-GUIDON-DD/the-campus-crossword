@@ -1,29 +1,26 @@
 .direction {
-  padding: 0.5em;
-  margin: 1em;
-  width: 1/2;
-  font-family: "Open Sans", sans-serif;
+  font-family: "Chivo", sans-serif;
+  color: white;
 }
 
 .direction > .header {
-  font-weight: 800;
-  margin-bottom: 1em;
+  font-weight: 500;
+  font-size: 30px;
+
+  font-family: "MD Nichrome Test", sans-serif;
 }
 
 .direction > .clue {
-  padding-bottom: 0.5em;
 }
 
 .clue {
   display: flex;
   align-items: center;
   text-align: justify;
-  margin-bottom: 0.5rem;
 }
 
 .clue strong {
   flex-shrink: 0;
-  margin-right: 1rem;
   font-weight: bold;
 }
 

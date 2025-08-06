@@ -46,28 +46,30 @@ function CrosswordPage() {
 
   return (
     <>
-      {!timerOn && <PausedModal startTimer={toggleTime} />}
-      <ThemeProvider
-        theme={{
-          allowNonSquare: true,
-          gridBackground: "#white",
-          cellBackground: "white",
-          cellBorder: "#444444",
-          textColor: "#444444",
-          numberColor: "#444444",
-          focusBackground: "#D988CA",
-          highlightBackground: "rgba(249,221,244,0.95)",
-        }}
-      >
-        <section className="w-full px-18">
-          <CrosswordHeader
-            timerRef={timerRef}
-            timerOn={timerOn}
-            toggleTime={toggleTime}
-          />
-          <CrosswordComponent />
-        </section>
-      </ThemeProvider>
+      <section className="rounded-3xl bg-[#99A7B0]/30 m-5 backdrop-blur-xs">
+        {!timerOn && <PausedModal startTimer={toggleTime} />}
+        <ThemeProvider
+          theme={{
+            allowNonSquare: true,
+            gridBackground: "rgba(0, 0, 0, 0.15)",
+            cellBackground: "white",
+            cellBorder: "#444444",
+            textColor: "#444444",
+            numberColor: "#444444",
+            focusBackground: "#3A6B9F",
+            highlightBackground: "#A1ADBE",
+          }}
+        >
+          <section className="w-full px-18">
+            <CrosswordHeader
+              timerRef={timerRef}
+              timerOn={timerOn}
+              toggleTime={toggleTime}
+            />
+            <CrosswordComponent />
+          </section>
+        </ThemeProvider>
+      </section>
     </>
   );
 }
