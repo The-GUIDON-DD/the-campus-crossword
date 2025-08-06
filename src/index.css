@@ -1,3 +1,6 @@
+@import url("https://fonts.cdnfonts.com/css/md-nichrome-test");
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap");
+
 @import "tailwindcss";
 
 @theme {
@@ -5,10 +8,16 @@
   --color-primary: #062e6f;
   --color-light: #d9d9d9;
   --color-error: #db4437;
+  --font-display: "MD Nichrome Test", sans-serif;
+  --font-body: "Open Sans", sans-serif;
 }
 
 a {
   color: white;
+}
+
+#root {
+  width: 100%;
 }
 
 :root {
@@ -50,18 +59,11 @@ h1 {
 }
 
 button {
-  border-radius: 8px;
-  border: 1px solid transparent;
-  padding: 0.6em 1.2em;
-  font-size: 1em;
-  font-weight: 500;
-  font-family: inherit;
   cursor: pointer;
-  transition: border-color 0.25s;
 }
 
 button:hover {
-  border-color: #646cff;
+  cursor: pointer;
 }
 
 button:focus,
@@ -78,8 +80,8 @@ button:focus-visible {
   a:hover {
     color: #747bff;
   }
+}
 
-  button {
-    background-color: #f9f9f9;
-  }
+.clue {
+  padding: 10px;
 }
