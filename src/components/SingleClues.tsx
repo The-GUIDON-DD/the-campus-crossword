@@ -3,13 +3,15 @@ import { useContext } from "react";
 import { CrosswordContext } from "@jaredreisinger/react-crossword";
 import data from "../data/crosswords.json";
 
-export default function SingleClues() {
+export default function SingleClues({ day }) {
   const {
     focused,
     selectedDirection: currentDirection,
     selectedNumber: currentNumber,
     handleClueSelected,
   } = useContext(CrosswordContext);
+
+  const crossword = data[day].crossword;
 
   function handleQuestionChange(navigation: string) {
     let nextNumber = parseInt(currentNumber);
@@ -18,10 +20,10 @@ export default function SingleClues() {
 
     // test if clue exists in current direction
     const otherDirection = currentDirection === "across" ? "down" : "across";
-    if (data[0].crossword[currentDirection][nextNumber])
+    if (crossword[currentDirection][nextNumber])
       handleClueSelected(currentDirection, nextNumber.toString());
     // test if clue exists in other direction
-    else if (data[0].crossword[otherDirection][nextNumber])
+    else if (crossword[otherDirection][nextNumber])
       handleClueSelected(
         currentDirection === "across" ? "down" : "across", // hack
         nextNumber.toString(),
@@ -29,7 +31,7 @@ export default function SingleClues() {
   }
 
   return focused ? (
-    <div className="w-full bg-[rgba(28,68,128,0.5)] flex justify-between lg:hidden font-body text-white backdrop-blur-xs mt-4 px-4 rounded-sm">
+    <div className="w-full bg-[rgba(28,68,128,0.5)] flex justify-between items-center lg:hidden font-body text-white backdrop-blur-xs mt-4 px-4 rounded-sm">
       <img
         src="/assets/chevron-right.svg"
         alt=""
@@ -40,7 +42,7 @@ export default function SingleClues() {
       />
       <p className="py-4 mx-4 text-center">
         {currentNumber}-{currentDirection}:{" "}
-        {data[0].crossword[currentDirection][currentNumber].clue}
+        {crossword[currentDirection][currentNumber].clue}
       </p>
       <img
         src="/assets/chevron-right.svg"

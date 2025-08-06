@@ -1,7 +1,11 @@
 import { useImperativeHandle, useState, useEffect, forwardRef } from "react";
+import { useOutletContext } from "react-router";
+import { formatTime } from "../utils/utils";
 
 const Timer = forwardRef(function Timer(_, ref) {
-  const [timer, setTimer] = useState(0);
+  const ctx = useOutletContext();
+  const timer = ctx.timer;
+  const setTimer = ctx.setTimer;
   const [isActive, setActive] = useState(true);
   const [isPaused, setPaused] = useState(false);
 
@@ -20,15 +24,6 @@ const Timer = forwardRef(function Timer(_, ref) {
 
     return () => clearInterval(interval);
   }, [isActive, isPaused, timer]);
-
-  function formatTime(ticks: number) {
-    const min = Math.floor(ticks / 60);
-    const sec = ticks % 60;
-    const minPadded = `${min}`.padStart(2, "0");
-    const secPadded = `${sec}`.padStart(2, "0");
-
-    return `${minPadded}:${secPadded}`;
-  }
 
   useImperativeHandle(ref, () => {
     return {
