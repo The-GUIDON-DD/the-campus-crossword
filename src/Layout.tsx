@@ -7,7 +7,7 @@ export default function Layout() {
         <Outlet />
       </main>
       <footer className="grow-0 pl-4 w-screen h-9 py-2 bg-linear-to-l from-[rgba(252,214,102,0.82)] to-primary to-99%">
-        <p className="text-white text-center w-full font-footer">
+        <p className="text-white text-center w-full font-footer text-bold">
           Written by Bree Bernabe and Alekxie Castaños, Designed by Shami
           Sawalha, Developed by Paige Carbonell, Cheska Huang, and Abby Montayre
         </p>
