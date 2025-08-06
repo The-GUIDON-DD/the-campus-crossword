@@ -48,7 +48,7 @@ function CrosswordPage() {
 
   return (
     <>
-      <section className="flex flex-row flex-wrap w-full px-20 items-center  justify-center md:justify-between">
+      <section className="flex flex-row flex-wrap w-full px-20 items-center justify-center md:justify-between">
         <Link to="/">
           <section className="flex flex-row">
             <img

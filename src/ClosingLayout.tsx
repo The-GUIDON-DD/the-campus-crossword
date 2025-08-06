@@ -25,7 +25,7 @@ export default function ClosingLayout() {
         <main className="text-black w-full flex flex-col items-center grow">
           <Outlet />
         </main>
-        <footer className="flex items-center justify-end grow-0 px-4 gap-2 w-screen h-12 py-2 bg-[rgba(19,62,128,0.6)] backdrop-blur-xs">
+        <footer className="hidden lg:flex items-center justify-end grow-0 px-4 gap-2 w-screen h-12 py-2 bg-[rgba(19,62,128,0.6)] backdrop-blur-xs">
           <a href="https://vantage.theguidon.com">
             <img className="h-6 pr-0" src="/assets/LogoLight.svg" />
           </a>
