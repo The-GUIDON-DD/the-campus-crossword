@@ -1,10 +1,13 @@
+import { Link } from "react-router";
 import { IoIosArrowBack } from "react-icons/io";
 
 function CrosswordInstructions() {
   return (
     <>
       <div className="w-200 bg-primary/50 font-body text-white rounded-2xl gap-5 px-10 py-8 flex flex-col items-left shadow-sm relative backdrop-blur-xs transform-75">
-        <IoIosArrowBack className="absolute top-10 right-10" />
+        <Link to="/">
+          <IoIosArrowBack className="absolute top-10 right-10" />
+        </Link>
         <h2 className="text-4xl -mb-3 font-display font-medium">How to Play</h2>
         <p className="text-base">
           The Campus Crossword will have three releases. Each puzzle will have

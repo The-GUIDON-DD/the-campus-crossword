@@ -1,10 +1,7 @@
-import { useState } from "react";
 import { Link } from "react-router";
-import CrosswordInstructions from "./components/CrosswordInstructions";
 import { getDay } from "./utils/utils";
 
 export default function Home() {
-  const [showModal, setShowModal] = useState(false);
   return (
     <>
       <section className="size-full flex flex-col px-25 py-2 items-center justify-center">
@@ -24,12 +21,11 @@ export default function Home() {
           </p>
         </section>
         <section className="flex flex-col mt-5 gap-2 relative">
-          <button
-            onClick={() => setShowModal(true)}
-            className="bg-primary text-white text-center py-1 px-5 rounded-sm w-full"
-          >
-            How to Play
-          </button>
+          <Link to="/instructions">
+            <button className="bg-primary text-white text-center py-1 px-5 rounded-sm w-full">
+              How to Play
+            </button>
+          </Link>
           {getDay() < 3 && (
             <Link to={`/game/${getDay()}`}>
               <p className="bg-primary text-white text-center py-1 px-5 rounded-sm">
@@ -44,9 +40,6 @@ export default function Home() {
           </Link>
         </section>
       </section>
-      {showModal && (
-        <CrosswordInstructions onClose={() => setShowModal(false)} />
-      )}
     </>
   );
 }
