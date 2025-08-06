@@ -48,7 +48,7 @@ const Timer = forwardRef(function Timer(_, ref) {
   }, [isActive, isPaused, timer]);
 
   return (
-    <div>
+    <div className="">
       <p>{formatTime(timer)}</p>
     </div>
   );

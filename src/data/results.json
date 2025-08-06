@@ -4,8 +4,16 @@
     "totalQuestions": 11,
     "ranges": [
       { "low": 0, "high": 4, "message": "That's okay, now you know more!" },
-      { "low": 5, "high": 8, "message": "Keep trying, you’re on the right track!" },
-      { "low": 9, "high": 10, "message": "Aww, that was close! Better luck next time 🫡" },
+      {
+        "low": 5,
+        "high": 8,
+        "message": "Keep trying, you’re on the right track!"
+      },
+      {
+        "low": 9,
+        "high": 10,
+        "message": "Aww, that was close! Better luck next time 🫡"
+      },
       { "low": 11, "high": 11, "message": "True blue indeed!" }
     ]
   },
@@ -14,8 +22,16 @@
     "totalQuestions": 13,
     "ranges": [
       { "low": 0, "high": 4, "message": "That's okay, now you know more!" },
-      { "low": 5, "high": 8, "message": "Keep trying, you’re on the right track!" },
-      { "low": 9, "high": 10, "message": "Aww, that was close! Better luck next time 🫡" },
+      {
+        "low": 5,
+        "high": 8,
+        "message": "Keep trying, you’re on the right track!"
+      },
+      {
+        "low": 9,
+        "high": 10,
+        "message": "Aww, that was close! Better luck next time 🫡"
+      },
       { "low": 11, "high": 13, "message": "True blue indeed!" }
     ]
   },
@@ -24,8 +40,16 @@
     "totalQuestions": 12,
     "ranges": [
       { "low": 0, "high": 4, "message": "That's okay, now you know more!" },
-      { "low": 5, "high": 8, "message": "Keep trying, you’re on the right track!" },
-      { "low": 9, "high": 10, "message": "Aww, that was close! Better luck next time 🫡" },
+      {
+        "low": 5,
+        "high": 8,
+        "message": "Keep trying, you’re on the right track!"
+      },
+      {
+        "low": 9,
+        "high": 10,
+        "message": "Aww, that was close! Better luck next time 🫡"
+      },
       { "low": 11, "high": 12, "message": "True blue indeed!" }
     ]
   }
