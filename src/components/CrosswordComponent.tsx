@@ -4,7 +4,7 @@ import "./CrosswordComponent.css";
 function CrosswordComponent() {
   return (
     <section className="flex flex-row">
-      <section className="w-3/6 h-158 m-5 shadow-xl">
+      <section className="w-3/6 m-5">
         <CrosswordGrid />
       </section>
       <section className="w-1/2 m-2 flex flex-row">
