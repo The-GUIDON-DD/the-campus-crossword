@@ -9,9 +9,11 @@ function ClosingPage({ goToShare }) {
   const navigate = useNavigate();
 
   return (
-    <div className="flex flex-col justify-center items-center min-h-screen">
-      <div className="flex text-black text-left rounded-2xl">
-        <div className="bg-[rgba(19,62,128,0.5)] rounded-xl p-10 lg:px-25 lg:py-15 flex flex-col items-left m-4 max-w-150 lg:max-w-200 shadow-sm text-center text-white backdrop-blur-xs">
+    <div className="flex flex-col justify-center items-center min-h-screen text-white">
+      <p className="text-9xl font-[500] font-display">BLUE-LINGO</p>
+      <p className="text-7xl font-[500] font-display">THE CAMPUS CROSSWORD</p>
+      <div className="flex text-left rounded-2xl">
+        <div className="bg-[rgba(19,62,128,0.5)] rounded-xl p-10 lg:px-25 lg:py-15 flex flex-col items-left m-4 max-w-150 lg:max-w-200 shadow-sm text-center backdrop-blur-xs">
           {gameIndex < 2 && (
             <p className="font-display font-[500] mb-8 text-4xl">
               Good job, Atenean!

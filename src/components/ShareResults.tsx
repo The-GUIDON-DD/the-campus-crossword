@@ -48,7 +48,9 @@ const ShareResults: React.FC<ShareResultsProps> = ({ day, score }) => {
   }
 
   return (
-    <div className="flex flex-col justify-center items-center min-h-screen">
+    <div className="flex flex-col justify-center items-center min-h-screen text-white">
+      <p className="text-9xl font-[500] font-display">BLUE-LINGO</p>
+      <p className="text-7xl font-[500] font-display">THE CAMPUS CROSSWORD</p>
       <div className="flex gap-5 text-black text-left rounded-2xl">
         <div className="bg-[rgba(19,62,128,0.5)] rounded-xl p-15 gap-2 flex flex-col items-left m-4 max-w-85 shadow-sm text-center text-2xl backdrop-blur-xs text-white">
           <p className="font-display mb-4 font-[500] text-4xl">{result}</p>
@@ -57,13 +59,13 @@ const ShareResults: React.FC<ShareResultsProps> = ({ day, score }) => {
       </div>
       <button
         onClick={shareResult}
-        className="bg-[rgba(19,62,128,0.5)] text-white rounded-4xl mt-2 lg:mt-6 backdrop-blur-xs px-8 py-3"
+        className="bg-[rgba(19,62,128,0.5)] rounded-4xl mt-2 lg:mt-6 backdrop-blur-xs px-8 py-3"
       >
         Share
       </button>
       <button
         onClick={() => navigate("/")}
-        className="border-[1px] border-white text-white rounded-4xl mt-4 px-8 py-3 backdrop-blur-xs"
+        className="border-[1px] border-white rounded-4xl mt-4 px-8 py-3 backdrop-blur-xs"
       >
         Return to Home
       </button>
