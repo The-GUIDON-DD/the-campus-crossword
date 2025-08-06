@@ -5,6 +5,7 @@ import CrosswordComponent from "./CrosswordComponent";
 import { ThemeProvider } from "@jaredreisinger/react-crossword";
 import CrosswordHeader from "./CrosswordHeader";
 import PausedModal from "./PausedModal";
+import { Link } from "react-router";
 
 function CrosswordPage() {
   const timerRef = useRef(null);
@@ -46,6 +47,21 @@ function CrosswordPage() {
 
   return (
     <>
+      <section className="place-self-start">
+        <Link to="/">
+          <section className="flex flex-row ml-10 mt-10 mb-0">
+            <img className="m-2" src="/assets/IconLight.svg"></img>
+            <section className="flex flex-col justify-center align-items-center text-white">
+              <h3 className="font-display font-medium text-2xl m-0">
+                BLUE LINGO
+              </h3>
+              <h4 className="font-display font-medium text-xl m-0">
+                The Campus Crossword
+              </h4>
+            </section>
+          </section>
+        </Link>
+      </section>
       <section className="m-20 mx-5 rounded-3xl bg-[#99A7B0]/30 backdrop-blur-xs">
         {!timerOn && <PausedModal startTimer={toggleTime} />}
         <ThemeProvider

@@ -10,9 +10,6 @@
   font-family: "MD Nichrome Test", sans-serif;
 }
 
-.direction > .clue {
-}
-
 .clue {
   display: flex;
   align-items: center;

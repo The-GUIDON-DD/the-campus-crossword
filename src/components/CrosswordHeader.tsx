@@ -6,7 +6,7 @@ import { getDay } from "../utils/utils.js";
 export default function CrosswordHeader({ timerRef, toggleTime, timerOn }) {
   return (
     <>
-      <header className="crossword-header flex flex-row justify-between items-stretch w-full mt-5 h-[50px]">
+      <header className="crossword-header flex flex-row justify-between items-stretch w-full m-8 h-[50px]">
         <section className="timer flex flex-row gap-2 items-center text-white rounded-3xl bg-[#3A6B9F] p-3">
           <button onClick={toggleTime}>
             {timerOn ? <IoMdPause /> : <IoMdPlay />}
