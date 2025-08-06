@@ -68,6 +68,9 @@ export default function SharePage() {
 
   function getScore() {
     const guesses = crosswordContext.clues;
+    if (!crosswordContext || !guesses) {
+      return 0;
+    }
     let correct = 0;
     for (const direction of Object.keys(guesses)) {
       for (const clue of guesses[direction]) {
