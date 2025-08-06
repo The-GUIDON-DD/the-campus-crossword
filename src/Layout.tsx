@@ -7,7 +7,7 @@ export default function Layout() {
         <Outlet />
       </main>
       <footer className="hidden lg:block grow-0 pl-4 w-screen py-2 bg-[rgba(19,62,128,0.6)] backdrop-blur-xs">
-        <p className="text-white text-center w-full font-footer text-bold">
+        <p className="text-white text-center w-full font-footer font-semibold">
           Written by Bree Bernabe and Alekxie Castaños, Designed by Shami
           Sawalha, Developed by Paige Carbonell, Cheska Huang, and Abby Montayre
         </p>
