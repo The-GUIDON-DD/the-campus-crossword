@@ -1,5 +1,4 @@
 import { useContext, useState } from "react";
-import { getDay } from "../utils/utils";
 import { CrosswordContext } from "@jaredreisinger/react-crossword";
 import ShareResults from "./ShareResults";
 import { useParams } from "react-router";
@@ -9,12 +8,14 @@ function ClosingPage({ goToShare }) {
 
   return (
     <div className="flex flex-col justify-center items-center min-h-screen">
-      <div className="flex gap-5 text-black text-left rounded-2xl">
-        <div className="bg-[#FCD666] rounded-xl p-10 lg:px-25 lg:py-15 gap-2 flex flex-col items-left m-4 max-w-100 lg:max-w-200 shadow-sm text-center">
+      <div className="flex text-black text-left rounded-2xl">
+        <div className="bg-[rgba(19,62,128,0.5)] rounded-xl p-10 lg:px-25 lg:py-15 flex flex-col items-left m-4 max-w-150 lg:max-w-200 shadow-sm text-center text-white backdrop-blur-xs">
           {gameIndex < 2 && (
-            <p className="font-bold mb-8 text-4xl">Good job, Atenean!</p>
+            <p className="font-display font-[500] mb-8 text-4xl">
+              Good job, Atenean!
+            </p>
           )}
-          <p className="text-base lg:text-[1.75rem]">
+          <p className="font-body lg:text-[1.75rem]">
             {gameIndex < 2 ? (
               <>
                 <p>
@@ -48,9 +49,15 @@ function ClosingPage({ goToShare }) {
       </div>
       <button
         onClick={goToShare}
-        className="bg-primary text-white py-1 rounded-sm mt-12 w-60"
+        className="bg-[rgba(19,62,128,0.5)] text-white rounded-4xl mt-4 px-8 py-3 backdrop-blur-xs"
       >
         View Score
+      </button>
+      <button
+        onClick={goToShare}
+        className="border-[1px] border-white text-white rounded-4xl mt-4 px-8 py-3 backdrop-blur-xs"
+      >
+        Return to Home
       </button>
     </div>
   );
