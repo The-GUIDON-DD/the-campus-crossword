@@ -48,47 +48,58 @@ function CrosswordPage() {
 
   return (
     <>
-      <section className="flex flex-row flex-wrap w-full px-20 items-center justify-center md:justify-between">
-        <Link to="/">
-          <section className="flex flex-row">
-            <img
-              className="m-2 drop-shadow-lg h-20"
-              src="/assets/IconLight.svg"
-            ></img>
+      <div className="w-full h-dvh flex flex-col gap-0">
+        <main className="text-black w-full flex flex-col items-center grow">
+          <section className="flex flex-row flex-wrap w-full px-20 items-center justify-center md:justify-between">
+            <Link to="/">
+              <section className="flex flex-row">
+                <img
+                  className="m-2 drop-shadow-lg h-20"
+                  src="/assets/IconLight.svg"
+                ></img>
+              </section>
+            </Link>
+            <Link to="/archives">
+              <p className="px-7 py-2 rounded-full border-white border bg-transparent shadow-[0_4px_12px_0_rgba(0,0,0,0.2)] hover:text-white font-footer">
+                See All Games
+              </p>
+            </Link>
           </section>
-        </Link>
-        <Link to="/archives">
-          <p className="px-7 py-2 rounded-full border-white border bg-transparent shadow-[0_4px_12px_0_rgba(0,0,0,0.2)] hover:text-white font-footer">
-            See All Games
+          <section className="m-5 w-10/12 rounded-3xl bg-[#99A7B0]/30 backdrop-blur-sm shadow-[0_4px_12px_0_rgba(0,0,0,0.2)]">
+            {!timerOn && <PausedModal startTimer={toggleTime} />}
+            <ThemeProvider
+              theme={{
+                allowNonSquare: true,
+                gridBackground: "rgba(0, 0, 0, 0.15)",
+                cellBackground: "rgba(28,68,128,0.2)",
+                cellBorder: "#444444",
+                textColor: "white",
+                numberColor: "#444444",
+                focusBackground: "#3A6B9F",
+                highlightBackground: "rgba(28,68,128,0.5)",
+              }}
+            >
+              <section className="w-full p-10">
+                <CrosswordHeader
+                  timerRef={timerRef}
+                  timerOn={timerOn}
+                  toggleTime={toggleTime}
+                  dayNumber={index + 1}
+                  theme={data[index].theme}
+                />
+                <CrosswordComponent day={gameIndex} />
+              </section>
+            </ThemeProvider>
+          </section>
+        </main>
+        <footer className="hidden lg:flex items-center grow-0 pl-4 w-screen h-8 py-2 bg-[rgba(19,62,128,0.6)] backdrop-blur-xs">
+          <p className="w-full text-white text-center font-footer">
+            Written by Bree Bernabe and Alekxie Castaños, Designed by Shami
+            Sawalha, Developed by Paige Carbonell, Cheska Huang, and Abby
+            Montayre
           </p>
-        </Link>
-      </section>
-      <section className="m-5 w-10/12 rounded-3xl bg-[#99A7B0]/30 backdrop-blur-sm shadow-[0_4px_12px_0_rgba(0,0,0,0.2)]">
-        {!timerOn && <PausedModal startTimer={toggleTime} />}
-        <ThemeProvider
-          theme={{
-            allowNonSquare: true,
-            gridBackground: "rgba(0, 0, 0, 0.15)",
-            cellBackground: "rgba(28,68,128,0.2)",
-            cellBorder: "#444444",
-            textColor: "white",
-            numberColor: "#444444",
-            focusBackground: "#3A6B9F",
-            highlightBackground: "rgba(28,68,128,0.5)",
-          }}
-        >
-          <section className="w-full p-10">
-            <CrosswordHeader
-              timerRef={timerRef}
-              timerOn={timerOn}
-              toggleTime={toggleTime}
-              dayNumber={index + 1}
-              theme={data[index].theme}
-            />
-            <CrosswordComponent />
-          </section>
-        </ThemeProvider>
-      </section>
+        </footer>
+      </div>
     </>
   );
 }

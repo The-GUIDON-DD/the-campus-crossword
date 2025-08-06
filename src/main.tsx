@@ -23,12 +23,12 @@ createRoot(document.getElementById("root")!).render(
         </Route>
         <Route path="game/:gameIndex" element={<CrosswordLayout />}>
           <Route index element={<CrosswordPage />} />
-        </Route>
-        <Route path="game/:gameIndex/close" element={<ClosingLayout />}>
-          <Route index element={<CloseShare />} />
-        </Route>
-        <Route path="game/:gameIndex/share" element={<ClosingLayout />}>
-          <Route index element={<SharePage />} />
+          <Route path="close" element={<ClosingLayout />}>
+            <Route index element={<CloseShare />} />
+          </Route>
+          <Route path="share" element={<ClosingLayout />}>
+            <Route index element={<SharePage />} />
+          </Route>
         </Route>
       </Routes>
     </BrowserRouter>

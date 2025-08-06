@@ -4,14 +4,14 @@ import SingleClues from "./SingleClues.js";
 import { Link } from "react-router";
 import { getDay } from "../utils/utils.js";
 
-function CrosswordComponent() {
+function CrosswordComponent({ day }) {
   return (
     <div className="flex flex-row w-full pt-5 lg:p-10 lg:pr-5 justify-center">
       <div className="w-full flex flex-col items-center">
         <div className="px-4 w-full min-w-80 max-w-200 lg:max-w-[auto]">
           <CrosswordGrid />
         </div>
-        <SingleClues />
+        <SingleClues day={day} />
         <div className="flex gap-4 font-body">
           <Link to={`/game/${getDay()}/close`} className="lg:hidden">
             <button className="bg-[rgba(19,62,128,0.5)] text-white rounded-4xl mt-4 px-8 py-3 backdrop-blur-xs">
@@ -25,7 +25,7 @@ function CrosswordComponent() {
           </Link>
         </div>
       </div>
-      <div className="hidden lg:flex">
+      <div className="hidden lg:flex w-9/12">
         <DirectionClues direction="across" />
         <DirectionClues direction="down" />
       </div>
