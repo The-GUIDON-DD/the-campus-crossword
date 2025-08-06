@@ -46,15 +46,15 @@ const ShareResults: React.FC<ShareResultsProps> = ({ day, score }) => {
 
   return (
     <div className="flex flex-col justify-center items-center min-h-screen">
-      <div className="flex gap-5 text-black text-left border-2 border-[#FCD666] rounded-2xl">
-        <div className="bg-[#FCD666] rounded-xl px-15 py-35 gap-2 flex flex-col items-left m-4 w-85 shadow-sm text-center text-2xl">
+      <div className="flex gap-5 text-black text-left rounded-2xl">
+        <div className="bg-[#FCD666] rounded-xl p-15 gap-2 flex flex-col items-left m-4 max-w-85 shadow-sm text-center text-2xl">
           <p className="font-bold mb-4">{result}</p>
           <p>{message}</p>
         </div>
       </div>
       <button
         onClick={shareResult}
-        className="bg-primary text-white py-1 px-5 rounded-sm mt-12 w-60"
+        className="bg-primary text-white py-1 px-5 rounded-sm mt-2 lg:mt-6 w-60"
       >
         Share
       </button>
