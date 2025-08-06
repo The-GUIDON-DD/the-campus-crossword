@@ -1,5 +1,4 @@
 import DayCard from "../components/DayCard";
-import { useState } from "react";
 import data from "../data/crosswords.json";
 import { NavLink, Link } from "react-router";
 import { getDay } from "../utils/utils";
