@@ -59,10 +59,10 @@ function CloseShare() {
   return (
     <section className="flex flex-col items-center justify-center size-full text-white">
       <img src="/assets/LogoLongWhite.svg" alt="" />
-      <h1 className="uppercase font-display text-8xl text-shadow-[0_2px_15px_rgba(8,25,63,0.3)] font-semibold">
+      <h1 className="uppercase font-display text-7xl text-shadow-[0_2px_15px_rgba(8,25,63,0.3)] font-semibold">
         BLUE-LINGO
       </h1>
-      <h2 className="capitalize font-display text-4xl text-shadow-[0_2px_15px_rgba(8,25,63,0.3)] font-medium">
+      <h2 className="capitalize font-display text-6xl text-shadow-[0_2px_15px_rgba(8,25,63,0.3)] font-medium">
         The Campus Crossword
       </h2>
       {page == "close" ? (
@@ -71,7 +71,7 @@ function CloseShare() {
         <ShareResults day={parseInt(gameIndex) + 1} score={getScore()} />
       )}
       <Link to="/">
-        <p className="px-7 py-2 rounded-full border-white border bg-transparent text-white hover:text-white font-footer mt-4">
+        <p className="px-7 py-2 rounded-full border-white border bg-transparent text-white hover:text-white font-footer my-4">
           Return to Home
         </p>
       </Link>

@@ -51,19 +51,22 @@ function CrosswordPage() {
       <section className="flex flex-row w-full px-20 py-10 pb-0 items-center justify-between">
         <Link to="/">
           <section className="flex flex-row">
-            <img className="m-2" src="/assets/IconLight.svg"></img>
+            <img
+              className="m-2 drop-shadow-lg"
+              src="/assets/IconLight.svg"
+            ></img>
             <section className="flex flex-col justify-center align-items-center text-white">
-              <h3 className="font-display font-medium text-2xl m-0">
+              <h3 className="font-display font-medium text-2xl drop-shadow-lg m-0">
                 BLUE LINGO
               </h3>
-              <h4 className="font-display font-medium text-xl m-0">
+              <h4 className="font-display font-medium text-xl drop-shadow-lg m-0">
                 The Campus Crossword
               </h4>
             </section>
           </section>
         </Link>
         <Link to="/archives">
-          <p className="px-7 py-2 rounded-full border-white border bg-transparent shadow-[0_4px_12px_0_rgba(0,0,0,0.2)] hover:text-white">
+          <p className="px-7 py-2 rounded-full border-white border bg-transparent shadow-[0_4px_12px_0_rgba(0,0,0,0.2)] hover:text-white font-footer">
             See All Games
           </p>
         </Link>
