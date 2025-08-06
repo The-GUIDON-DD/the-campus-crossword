@@ -10,6 +10,7 @@ import ClosingLayout from "./ClosingLayout.tsx";
 import CloseShare from "./components/ClosingPage.tsx";
 import CrosswordLayout from "./CrosswordLayout.tsx";
 import InstructionPage from "./pages/InstructionPage.tsx";
+import SharePage from "./components/ShareResults.tsx";
 
 createRoot(document.getElementById("root")!).render(
   <StrictMode>
@@ -25,6 +26,9 @@ createRoot(document.getElementById("root")!).render(
         </Route>
         <Route path="game/:gameIndex/close" element={<ClosingLayout />}>
           <Route index element={<CloseShare />} />
+        </Route>
+        <Route path="game/:gameIndex/share" element={<ClosingLayout />}>
+          <Route index element={<SharePage />} />
         </Route>
       </Routes>
     </BrowserRouter>

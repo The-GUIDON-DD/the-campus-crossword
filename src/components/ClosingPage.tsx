@@ -3,7 +3,7 @@ import { CrosswordContext } from "@jaredreisinger/react-crossword";
 import ShareResults from "./ShareResults";
 import { useParams, Link } from "react-router";
 
-function ClosingPage({ goToShare }) {
+function ClosingPage() {
   const { gameIndex } = useParams();
   function getClosingMessage() {
     if (gameIndex < 2) {
@@ -22,12 +22,11 @@ function ClosingPage({ goToShare }) {
         )}
         <p className="font-footer text-lg">{getClosingMessage()}</p>
       </div>
-      <button
-        onClick={goToShare}
-        className="px-7 py-2 rounded-full bg-[rgba(28,68,128,0.5)] hover:bg-[rgba(28,68,128,0.8)] shadow-[0_4px_12px_0_rgba(0,0,0,0.2)] duration-300 ease-in-out backdrop-blur-sm hover:text-white mt-5 font-footer"
-      >
-        View Score
-      </button>
+      <Link to={`/game/${gameIndex}/share`}>
+        <p className="px-7 py-2 rounded-full bg-[rgba(28,68,128,0.5)] hover:bg-[rgba(28,68,128,0.8)] shadow-[0_4px_12px_0_rgba(0,0,0,0.2)] duration-300 ease-in-out backdrop-blur-sm hover:text-white mt-5 font-footer">
+          View Score
+        </p>
+      </Link>
     </div>
   );
 }
@@ -79,4 +78,4 @@ function CloseShare() {
   );
 }
 
-export default CloseShare;
+export default ClosingPage;

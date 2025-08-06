@@ -1,5 +1,5 @@
 import { CrosswordProvider } from "@jaredreisinger/react-crossword";
-import { Outlet, useParams } from "react-router";
+import { Outlet, useParams, Link } from "react-router";
 import data from "./data/crosswords.json";
 import { useEffect, useRef } from "react";
 import { IconContext } from "react-icons";
@@ -23,7 +23,21 @@ export default function ClosingLayout() {
     <CrosswordProvider data={game} ref={crosswordRef}>
       <div className="w-full h-dvh flex flex-col gap-0">
         <main className="text-black w-full flex flex-col items-center grow">
-          <Outlet />
+          <section className="flex flex-col items-center justify-center size-full min-h-screen text-white backdrop-blur-xs">
+            <img src="/assets/LogoLongWhite.svg" alt="" />
+            <h1 className="uppercase font-display text-7xl text-shadow-[0_2px_15px_rgba(8,25,63,0.3)] font-semibold mt-8">
+              BLUE-LINGO
+            </h1>
+            <h2 className="capitalize font-display text-6xl text-shadow-[0_2px_15px_rgba(8,25,63,0.3)] font-medium text-center">
+              The Campus Crossword
+            </h2>
+            <Outlet />
+            <Link to="/">
+              <p className="px-7 py-2 rounded-full border-white border bg-transparent text-white hover:text-white font-footer my-4">
+                Return to Home
+              </p>
+            </Link>
+          </section>
         </main>
         <footer className="hidden lg:flex items-center justify-end grow-0 px-4 gap-2 w-screen h-12 py-2 bg-[rgba(19,62,128,0.6)] backdrop-blur-xs">
           <a href="https://vantage.theguidon.com">

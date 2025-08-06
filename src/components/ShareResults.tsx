@@ -1,5 +1,7 @@
-import React from "react";
+import React, { useContext } from "react";
 import resultsData from "../data/results.json";
+import { useParams } from "react-router";
+import { CrosswordContext } from "@jaredreisinger/react-crossword";
 
 const getFinalMessage = (day: number, score: number) => {
   const dayResult = resultsData.find((result) => result.day === day);
@@ -60,4 +62,23 @@ const ShareResults: React.FC<ShareResultsProps> = ({ day, score }) => {
   );
 };
 
-export default ShareResults;
+export default function SharePage() {
+  const { gameIndex } = useParams();
+  const crosswordContext = useContext(CrosswordContext);
+
+  function getScore() {
+    const guesses = crosswordContext.clues;
+    let correct = 0;
+    for (const direction of Object.keys(guesses)) {
+      for (const clue of guesses[direction]) {
+        if (clue.correct) {
+          correct += 1;
+        }
+      }
+    }
+
+    return correct;
+  }
+
+  return <ShareResults day={parseInt(gameIndex) + 1} score={getScore()} />;
+}
