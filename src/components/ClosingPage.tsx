@@ -19,7 +19,7 @@ function ClosingPage({ goToShare }) {
               Good job, Atenean!
             </p>
           )}
-          <p className="font-body lg:text-[1.75rem]">
+          <p className="font-body lg:text-xl">
             {gameIndex < 2 ? (
               <>
                 <p>

@@ -21,11 +21,11 @@ export default function ClosingLayout() {
   }, []);
   return (
     <CrosswordProvider data={game} ref={crosswordRef}>
-      <div className="w-full h-dvh flex flex-col gap-0">
-        <main className="text-black w-full flex flex-col items-center grow bg-cover bg-no-repeat bg-[url(/assets/Landing.png)] bg-center">
+      <div className="w-full flex flex-col gap-0 bg-cover bg-no-repeat bg-[url(/assets/Landing.png)] bg-center">
+        <main className="text-black w-full flex flex-col items-center grow">
           <Outlet />
         </main>
-        <footer className="flex items-center justify-end grow-0 px-4 gap-2 w-screen h-12 py-2 bg-linear-to-l from-[rgba(252,214,102,0.82)] to-primary to-99%">
+        <footer className="flex items-center justify-end grow-0 px-4 gap-2 w-screen h-12 py-2 bg-[rgba(19,62,128,0.5)] backdrop-blur-xs">
           <a href="https://vantage.theguidon.com">
             <img className="h-6 pr-0" src="/assets/LogoLight.svg" />
           </a>
