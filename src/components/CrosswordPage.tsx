@@ -55,14 +55,6 @@ function CrosswordPage() {
               className="m-2 drop-shadow-lg"
               src="/assets/IconLight.svg"
             ></img>
-            <section className="flex flex-col justify-center align-items-center text-white">
-              <h3 className="font-display font-medium text-2xl drop-shadow-lg m-0">
-                BLUE LINGO
-              </h3>
-              <h4 className="font-display font-medium text-xl drop-shadow-lg m-0">
-                The Campus Crossword
-              </h4>
-            </section>
           </section>
         </Link>
         <Link to="/archives">
