@@ -4,7 +4,7 @@ import { IoIosArrowBack } from "react-icons/io";
 function CrosswordInstructions() {
   return (
     <>
-      <div className="w-200 h-full text-left max-w-[90dvw] bg-primary/50 font-body text-white rounded-2xl gap-5 px-10 py-8 flex flex-col items-left shadow-sm relative backdrop-blur-xs mt-5">
+      <div className="w-11/12 h-full text-left max-w-[90dvw] bg-primary/50 font-body text-white rounded-2xl gap-5 px-10 py-8 flex flex-col items-left shadow-sm relative backdrop-blur-xs mt-5">
         <section className="flex flex-row justify-between items-center mb-5">
           <h2 className="text-4xl -mb-3 font-display font-medium">
             How to Play
