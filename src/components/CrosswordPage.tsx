@@ -6,9 +6,10 @@ import { ThemeProvider } from "@jaredreisinger/react-crossword";
 import CrosswordHeader from "./CrosswordHeader";
 import PausedModal from "./PausedModal";
 import { Link } from "react-router";
+import type { RefObject } from "react";
 
 function CrosswordPage() {
-  const timerRef = useRef(null);
+  const timerRef = useRef<any>(null);
   const [timerOn, setTimer] = useState(true);
   const { gameIndex } = useParams();
 
@@ -67,7 +68,7 @@ function CrosswordPage() {
           </p>
         </Link>
       </section>
-      <section className="m-5 rounded-3xl bg-[#99A7B0]/30 backdrop-blur-xs scale-90">
+      <section className="m-5 rounded-3xl bg-[#99A7B0]/30 backdrop-blur-sm scale-90">
         {!timerOn && <PausedModal startTimer={toggleTime} />}
         <ThemeProvider
           theme={{
@@ -86,6 +87,8 @@ function CrosswordPage() {
               timerRef={timerRef}
               timerOn={timerOn}
               toggleTime={toggleTime}
+              dayNumber={index + 1}
+              theme={data[index].theme}
             />
             <CrosswordComponent />
           </section>
