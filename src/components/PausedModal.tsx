@@ -1,7 +1,7 @@
 export default function PausedModal({ startTimer }) {
   return (
-    <div className="absolute w-full h-full bg-transparent flex justify-center items-center z-10 backdrop-blur-xs backdrop-grayscale-25">
-      <article className="flex flex-col items-center justify-center backdrop-blur-sm shadow-[0_3px_10px_0_rgba(0,0,0,0.2)] gap-1 bg-[rgba(19,62,128,0.5)] rounded-2xl text-white text-center px-8 py-16">
+    <div className="absolute w-full h-full bg-transparent flex py-30 justify-center z-10 backdrop-blur-xs backdrop-grayscale-25 right-5">
+      <article className="flex flex-col items-center justify-center backdrop-blur-sm shadow-[0_3px_10px_0_rgba(0,0,0,0.2)] w-5/12 gap-1 bg-[rgba(19,62,128,0.5)] rounded-2xl text-white text-center px-4 py-16 h-5/12">
         <h1 className="font-display text-5xl mb-12">Your game is paused.</h1>
         <button
           onClick={startTimer}

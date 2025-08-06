@@ -13,8 +13,7 @@
 }
 
 #root {
-  min-width: 100%;
-  min-height: 100%;
+  width: 100%;
   background: center / cover no-repeat url("/assets/BG.png");
   overflow-y: scroll;
 }

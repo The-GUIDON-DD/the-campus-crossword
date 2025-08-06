@@ -21,28 +21,30 @@ export default function ClosingLayout() {
   }, []);
   return (
     <CrosswordProvider data={game} ref={crosswordRef}>
-      <main className="text-black w-full flex flex-col items-center grow">
-        <Outlet />
-      </main>
-      <footer className="flex items-center justify-end grow-0 px-4 gap-2 w-screen h-12 py-2 bg-[rgba(19,62,128,0.5)] backdrop-blur-xs">
-        <a href="https://vantage.theguidon.com">
-          <img className="h-6 pr-0" src="/assets/LogoLight.svg" />
-        </a>
-        <IconContext.Provider value={{ color: "white", size: "1.2em" }}>
-          <a href="https://www.instagram.com/VantMag/">
-            <FiInstagram />
+      <div className="w-full h-dvh flex flex-col gap-0">
+        <main className="text-black w-full flex flex-col items-center grow">
+          <Outlet />
+        </main>
+        <footer className="flex items-center justify-end grow-0 px-4 gap-2 w-screen h-12 py-2 bg-[rgba(19,62,128,0.6)] backdrop-blur-xs">
+          <a href="https://vantage.theguidon.com">
+            <img className="h-6 pr-0" src="/assets/LogoLight.svg" />
           </a>
-          <a href="https://www.facebook.com/VantMag/">
-            <FaFacebookF />
-          </a>
-          <a href="https://twitter.com/VantMag/">
-            <FaXTwitter />
-          </a>
-          <a href="https://www.tiktok.com/@vantmag/">
-            <FaTiktok />
-          </a>
-        </IconContext.Provider>
-      </footer>
+          <IconContext.Provider value={{ color: "white", size: "1.2em" }}>
+            <a href="https://www.instagram.com/VantMag/">
+              <FiInstagram />
+            </a>
+            <a href="https://www.facebook.com/VantMag/">
+              <FaFacebookF />
+            </a>
+            <a href="https://twitter.com/VantMag/">
+              <FaXTwitter />
+            </a>
+            <a href="https://www.tiktok.com/@vantmag/">
+              <FaTiktok />
+            </a>
+          </IconContext.Provider>
+        </footer>
+      </div>
     </CrosswordProvider>
   );
 }
