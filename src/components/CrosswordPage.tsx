@@ -5,9 +5,11 @@ import CrosswordComponent from "./CrosswordComponent";
 import { ThemeProvider } from "@jaredreisinger/react-crossword";
 import CrosswordHeader from "./CrosswordHeader";
 import PausedModal from "./PausedModal";
+import { Link } from "react-router";
+import type { RefObject } from "react";
 
 function CrosswordPage() {
-  const timerRef = useRef(null);
+  const timerRef = useRef<any>(null);
   const [timerOn, setTimer] = useState(true);
   const { gameIndex } = useParams();
 
@@ -46,28 +48,55 @@ function CrosswordPage() {
 
   return (
     <>
-      {!timerOn && <PausedModal startTimer={toggleTime} />}
-      <ThemeProvider
-        theme={{
-          allowNonSquare: true,
-          gridBackground: "#white",
-          cellBackground: "white",
-          cellBorder: "#444444",
-          textColor: "#444444",
-          numberColor: "#444444",
-          focusBackground: "#D988CA",
-          highlightBackground: "rgba(249,221,244,0.95)",
-        }}
-      >
-        <section className="w-full px-18">
-          <CrosswordHeader
-            timerRef={timerRef}
-            timerOn={timerOn}
-            toggleTime={toggleTime}
-          />
-          <CrosswordComponent />
-        </section>
-      </ThemeProvider>
+      <section className="flex flex-row w-full px-20 py-10 pb-0 items-center justify-between">
+        <Link to="/">
+          <section className="flex flex-row">
+            <img
+              className="m-2 drop-shadow-lg"
+              src="/assets/IconLight.svg"
+            ></img>
+            <section className="flex flex-col justify-center align-items-center text-white">
+              <h3 className="font-display font-medium text-2xl drop-shadow-lg m-0">
+                BLUE LINGO
+              </h3>
+              <h4 className="font-display font-medium text-xl drop-shadow-lg m-0">
+                The Campus Crossword
+              </h4>
+            </section>
+          </section>
+        </Link>
+        <Link to="/archives">
+          <p className="px-7 py-2 rounded-full border-white border bg-transparent shadow-[0_4px_12px_0_rgba(0,0,0,0.2)] hover:text-white font-footer">
+            See All Games
+          </p>
+        </Link>
+      </section>
+      <section className="m-5 w-10/12 rounded-3xl bg-[#99A7B0]/30 backdrop-blur-sm shadow-[0_4px_12px_0_rgba(0,0,0,0.2)]">
+        {!timerOn && <PausedModal startTimer={toggleTime} />}
+        <ThemeProvider
+          theme={{
+            allowNonSquare: true,
+            gridBackground: "rgba(0, 0, 0, 0.15)",
+            cellBackground: "rgba(28,68,128,0.2)",
+            cellBorder: "#444444",
+            textColor: "white",
+            numberColor: "#444444",
+            focusBackground: "#3A6B9F",
+            highlightBackground: "rgba(28,68,128,0.5)",
+          }}
+        >
+          <section className="w-full p-10">
+            <CrosswordHeader
+              timerRef={timerRef}
+              timerOn={timerOn}
+              toggleTime={toggleTime}
+              dayNumber={index + 1}
+              theme={data[index].theme}
+            />
+            <CrosswordComponent />
+          </section>
+        </ThemeProvider>
+      </section>
     </>
   );
 }

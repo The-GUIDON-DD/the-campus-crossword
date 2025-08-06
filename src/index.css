@@ -1,18 +1,21 @@
+@import url("https://fonts.cdnfonts.com/css/md-nichrome-test");
+@import url("https://fonts.googleapis.com/css2?family=Chivo:ital,wght@0,100..900;1,100..900&display=swap");
 @import "tailwindcss";
 
 @theme {
   --color-accent: #fdd666;
-  --color-primary: #062e6f;
+  --color-primary: #133e80;
   --color-light: #d9d9d9;
   --color-error: #db4437;
-}
-
-a {
-  color: white;
+  --font-display: "MD Nichrome Test", sans-serif;
+  --font-body: "Chivo", sans-serif;
+  --font-footer: "Chivo", sans-serif;
 }
 
 #root {
   width: 100%;
+  background: center / cover no-repeat url("/assets/BG.png");
+  overflow-y: scroll;
 }
 
 :root {
@@ -32,12 +35,8 @@ a {
 
 a {
   font-weight: 500;
-  color: #646cff;
+  color: #ffffff;
   text-decoration: inherit;
-}
-
-a:hover {
-  color: #535bf2;
 }
 
 body {
@@ -46,11 +45,6 @@ body {
   place-items: center;
   min-width: 320px;
   min-height: 100vh;
-}
-
-h1 {
-  font-size: 3.2em;
-  line-height: 1.1;
 }
 
 button {
@@ -70,10 +64,6 @@ button:focus-visible {
   :root {
     color: #213547;
     background-color: #ffffff;
-  }
-
-  a:hover {
-    color: #747bff;
   }
 }
 

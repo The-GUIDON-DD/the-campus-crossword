@@ -1,52 +1,50 @@
-import { useState } from "react";
 import { Link } from "react-router";
-import CrosswordInstructions from "./components/CrosswordInstructions";
 import { getDay } from "./utils/utils";
 
 export default function Home() {
-  const [showModal, setShowModal] = useState(false);
   return (
     <>
-      <section className="size-full flex flex-col px-25 py-2 items-center justify-center">
-        <img className="w-0.8 mb-5" src="/assets/Logo.svg" alt="" />
-        <img className="w-0.8" src="/assets/title.svg" alt="" />
-        <section className="flex flex-col text-center w-lg gap-4">
-          <p>Hey Ateneans!</p>
-          <p>
-            Adapting to a diverse environment while catching up with school
-            lingo can be one of the most challenging parts of college life.
-            Refresh and learn your campus ABCs through Vantage Magazine's
-            crossword puzzles, curated for and about the Ateneo.
-          </p>
-          <p>
-            Freshman or not, challenge and ask yourself: how well do you really
-            know our Blue-lingo?
-          </p>
-        </section>
-        <section className="flex flex-col mt-5 gap-2 relative">
-          <button
-            onClick={() => setShowModal(true)}
-            className="bg-primary text-white text-center py-1 px-5 rounded-sm w-full"
-          >
-            How to Play
-          </button>
-          {getDay() < 3 && (
+      <section className="size-full flex justify-end items-center">
+        <section className="h-full w-7/12 flex flex-col items-center justify-center text-white text-center">
+          <img src="/assets/LogoLongWhite.svg" alt="" />
+          <h1 className="uppercase font-display text-7xl text-shadow-[0_2px_15px_rgba(8,25,63,0.3)] font-medium">
+            BLUE-LINGO
+          </h1>
+          <h2 className="capitalize font-display text-6xl text-shadow-[0_2px_15px_rgba(8,25,63,0.3)] font-medium">
+            The Campus Crossword
+          </h2>
+          <section className="mt-5 w-8/12 flex flex-col items-center gap-4 text-center font-footer text-shadow-[0_2px_15px_rgba(8,25,63,0.3)]">
+            <p>Hey Ateneans!</p>
+            <p>
+              Adapting to a diverse environment while catching up with school
+              lingo can be one of the most challenging parts of college life.
+              Refresh and learn your campus ABCs through Vantage Magazine’s
+              crossword puzzles, curated for and about the Ateneo.
+            </p>
+            <p>
+              Freshman or not, challenge and ask yourself:&ensp;
+              <strong>how well do you really know our Blue-lingo?</strong>
+            </p>
+          </section>
+          <section className="w-6/12 mt-5 flex flex-wrap justify-center font-footer gap-y-5 gap-x-2">
             <Link to={`/game/${getDay()}`}>
-              <p className="bg-primary text-white text-center py-1 px-5 rounded-sm">
+              <p className="px-7 py-2 rounded-full bg-[rgba(28,68,128,0.5)] hover:bg-[rgba(28,68,128,0.8)] shadow-[0_4px_12px_0_rgba(0,0,0,0.2)] duration-300 ease-in-out backdrop-blur-sm hover:text-white">
                 Play Today's Crossword
               </p>
             </Link>
-          )}
-          <Link to="/archives">
-            <p className="bg-primary text-white text-center py-1 px-5 rounded-sm">
-              See All Games
-            </p>
-          </Link>
+            <Link to="/archives">
+              <p className="px-7 py-2 rounded-full border-white border bg-transparent shadow-[0_4px_12px_0_rgba(0,0,0,0.2)] hover:text-white">
+                See All Games
+              </p>
+            </Link>
+            <Link to="/instructions">
+              <p className="px-7 py-2 rounded-full border-white border bg-transparent shadow-[0_4px_12px_0_rgba(0,0,0,0.2)] hover:text-white">
+                How To Play
+              </p>
+            </Link>
+          </section>
         </section>
       </section>
-      {showModal && (
-        <CrosswordInstructions onClose={() => setShowModal(false)} />
-      )}
     </>
   );
 }
