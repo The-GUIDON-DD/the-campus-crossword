@@ -95,7 +95,7 @@ function CloseShare() {
   }
 
   return (
-    <section className="flex flex-col items-center justify-center size-full min-h-screen text-white">
+    <section className="flex flex-col items-center justify-center size-full min-h-screen text-white backdrop-blur-lg">
       {page == "close" ? (
         <ClosingPage goToShare={goToShare} />
       ) : (
