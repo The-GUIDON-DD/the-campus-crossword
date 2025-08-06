@@ -60,12 +60,6 @@ const ShareResults: React.FC<ShareResultsProps> = ({ day, score }) => {
       >
         Share
       </button>
-      <button
-        onClick={() => navigate("/")}
-        className="border-[1px] border-white rounded-4xl mt-4 px-8 py-2 backdrop-blur-xs font-footer"
-      >
-        Return to Home
-      </button>
     </div>
   );
 };
