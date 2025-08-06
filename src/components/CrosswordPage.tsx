@@ -68,7 +68,7 @@ function CrosswordPage() {
           </p>
         </Link>
       </section>
-      <section className="m-5 rounded-3xl bg-[#99A7B0]/30 backdrop-blur-sm scale-90">
+      <section className="m-5 rounded-3xl bg-[#99A7B0]/30 backdrop-blur-sm">
         {!timerOn && <PausedModal startTimer={toggleTime} />}
         <ThemeProvider
           theme={{
