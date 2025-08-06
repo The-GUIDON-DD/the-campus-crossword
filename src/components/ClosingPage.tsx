@@ -6,21 +6,44 @@ import { useParams } from "react-router";
 
 function ClosingPage({ goToShare }) {
   const { gameIndex } = useParams();
-  function getClosingMessage() {
-    if (gameIndex < 2) {
-      return `That's a wrap for Day ${parseInt(gameIndex) + 1} of the: The Campus Crossword. You've unlocked key terms that are commonly used in both academic and campus slang. Now you are one step closer to mastering the Atenean slang! Comeback tomorrow for a new crossword to challenge your skills and put your knowledge to the test.`;
-    } else {
-      return `Congratulations! You have officially completed the final day of The Campus Crossword. Along the way, you’ve likely picked up some valuable terms and common slang used by fellow Ateneans that you may or may not already know! Despite the jitters and uncertainty a new academic year brings, you’re now ready to take on another year with lingo that you can rock on campus!`;
-    }
-  }
+
   return (
     <div className="flex flex-col justify-center items-center min-h-screen">
-      <div className="flex gap-5 text-black text-left border-2 border-[#FCD666] rounded-2xl">
-        <div className="bg-[#FCD666] rounded-xl px-25 py-15 gap-2 flex flex-col items-left m-4 w-200 shadow-sm text-center">
+      <div className="flex gap-5 text-black text-left rounded-2xl">
+        <div className="bg-[#FCD666] rounded-xl p-10 lg:px-25 lg:py-15 gap-2 flex flex-col items-left m-4 max-w-100 lg:max-w-200 shadow-sm text-center">
           {gameIndex < 2 && (
             <p className="font-bold mb-8 text-4xl">Good job, Atenean!</p>
           )}
-          <p className="text-[1.75rem]">{getClosingMessage()}</p>
+          <p className="text-base lg:text-[1.75rem]">
+            {gameIndex < 2 ? (
+              <>
+                <p>
+                  That's a wrap for Day {parseInt(gameIndex) + 1} of the: The
+                  Campus Crossword.
+                </p>
+                <br />
+                <p>
+                  You've unlocked key terms that are commonly used in both
+                  academic and campus slang. Now you are one step closer to
+                  mastering the Atenean slang!
+                </p>
+                <br />
+                <p>
+                  Comeback tomorrow for a new crossword to challenge your skills
+                  and put your knowledge to the test.
+                </p>
+              </>
+            ) : (
+              <>
+                Congratulations! You have officially completed the final day of
+                The Campus Crossword. Along the way, you’ve likely picked up
+                some valuable terms and common slang used by fellow Ateneans
+                that you may or may not already know! Despite the jitters and
+                uncertainty a new academic year brings, you’re now ready to take
+                on another year with lingo that you can rock on campus!
+              </>
+            )}
+          </p>
         </div>
       </div>
       <button

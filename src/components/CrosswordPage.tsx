@@ -59,7 +59,7 @@ function CrosswordPage() {
           highlightBackground: "rgba(249,221,244,0.95)",
         }}
       >
-        <section className="w-full px-18">
+        <section className="w-full px-4 lg:px-18">
           <CrosswordHeader
             timerRef={timerRef}
             timerOn={timerOn}
