@@ -1,4 +1,5 @@
 import { Link } from "react-router";
+import CrosswordInstructions from "./components/CrosswordInstructions";
 import { getDay } from "./utils/utils";
 
 export default function Home() {
