@@ -1,17 +1,20 @@
 import { useContext, useState } from "react";
 import { CrosswordContext } from "@jaredreisinger/react-crossword";
 import ShareResults from "./ShareResults";
-import { useNavigate } from "react-router";
 import { useParams, Link } from "react-router";
 
 function ClosingPage({ goToShare }) {
   const { gameIndex } = useParams();
-  const navigate = useNavigate();
 
   return (
-    <div className="flex flex-col justify-center items-center min-h-screen text-white">
-      <p className="text-9xl font-[500] font-display">BLUE-LINGO</p>
-      <p className="text-7xl font-[500] font-display">THE CAMPUS CROSSWORD</p>
+    <div className="flex flex-col justify-center items-center text-white">
+      <img src="/assets/LogoLongWhite.svg" alt="" />
+      <p className="text-5xl lg:text-9xl font-[500] font-display text-shadow-[0_2px_15px_rgba(8,25,63,0.3)] text-center">
+        BLUE-LINGO
+      </p>
+      <p className="text-3xl lg:text-7xl font-[500] font-display text-shadow-[0_2px_15px_rgba(8,25,63,0.3)] text-center">
+        THE CAMPUS CROSSWORD
+      </p>
       <div className="flex text-left rounded-2xl">
         <div className="bg-[rgba(19,62,128,0.5)] rounded-xl p-10 lg:px-25 lg:py-15 flex flex-col items-left m-4 max-w-150 lg:max-w-200 text-center backdrop-blur-sm shadow-[0_3px_10px_0_rgba(0,0,0,0.2)] ">
           {gameIndex < 2 && (
@@ -57,12 +60,12 @@ function ClosingPage({ goToShare }) {
       >
         View Score
       </button>
-      <button
-        onClick={() => navigate("/")}
+      <Link
+        to="/"
         className="border-[1px] border-white text-white rounded-4xl mt-4 px-8 py-3 backdrop-blur-xs"
       >
         Return to Home
-      </button>
+      </Link>
     </div>
   );
 }
@@ -92,24 +95,12 @@ function CloseShare() {
   }
 
   return (
-    <section className="flex flex-col items-center justify-center size-full text-white">
-      <img src="/assets/LogoLongWhite.svg" alt="" />
-      <h1 className="uppercase font-display text-7xl text-shadow-[0_2px_15px_rgba(8,25,63,0.3)] font-semibold">
-        BLUE-LINGO
-      </h1>
-      <h2 className="capitalize font-display text-6xl text-shadow-[0_2px_15px_rgba(8,25,63,0.3)] font-medium">
-        The Campus Crossword
-      </h2>
+    <section className="flex flex-col items-center justify-center size-full min-h-screen text-white">
       {page == "close" ? (
         <ClosingPage goToShare={goToShare} />
       ) : (
         <ShareResults day={parseInt(gameIndex) + 1} score={getScore()} />
       )}
-      <Link to="/">
-        <p className="px-7 py-2 rounded-full border-white border bg-transparent text-white hover:text-white font-footer my-4">
-          Return to Home
-        </p>
-      </Link>
     </section>
   );
 }
