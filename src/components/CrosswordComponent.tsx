@@ -4,7 +4,7 @@ import SingleClues from "./SingleClues.js";
 
 function CrosswordComponent() {
   return (
-    <div className="flex flex-row w-full p-10 pr-5">
+    <div className="flex flex-row w-full p-5 lg:p-10 lg:pr-5">
       <div className="w-500">
         <CrosswordGrid />
         <SingleClues />
