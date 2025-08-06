@@ -47,9 +47,9 @@ function CrosswordPage() {
 
   return (
     <>
-      <section className="place-self-start">
+      <section className="flex flex-row w-full px-20 py-10 pb-0 items-center justify-between">
         <Link to="/">
-          <section className="flex flex-row ml-10 mt-10 mb-0">
+          <section className="flex flex-row">
             <img className="m-2" src="/assets/IconLight.svg"></img>
             <section className="flex flex-col justify-center align-items-center text-white">
               <h3 className="font-display font-medium text-2xl m-0">
@@ -61,8 +61,13 @@ function CrosswordPage() {
             </section>
           </section>
         </Link>
+        <Link to="/archives">
+          <p className="px-7 py-2 rounded-full border-white border bg-transparent shadow-[0_4px_12px_0_rgba(0,0,0,0.2)] hover:text-white">
+            See All Games
+          </p>
+        </Link>
       </section>
-      <section className="m-20 mx-5 rounded-3xl bg-[#99A7B0]/30 backdrop-blur-xs">
+      <section className="m-5 rounded-3xl bg-[#99A7B0]/30 backdrop-blur-xs scale-90">
         {!timerOn && <PausedModal startTimer={toggleTime} />}
         <ThemeProvider
           theme={{
@@ -76,7 +81,7 @@ function CrosswordPage() {
             highlightBackground: "#A1ADBE",
           }}
         >
-          <section className="w-full px-18">
+          <section className="w-full p-10">
             <CrosswordHeader
               timerRef={timerRef}
               timerOn={timerOn}

@@ -11,7 +11,7 @@ function CrosswordComponent() {
         <div className="flex flex-col">
           <DirectionClues direction="across" />
         </div>
-        <div className="two flex flex-col">
+        <div className="flex flex-col">
           <DirectionClues direction="down" />
         </div>
       </section>
