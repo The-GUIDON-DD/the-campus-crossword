@@ -9,8 +9,10 @@ function CrosswordComponent() {
         <CrosswordGrid />
         <SingleClues />
       </div>
-      <DirectionClues direction="across" />
-      <DirectionClues direction="down" />
+      <div className="hidden lg:flex">
+        <DirectionClues direction="across" />
+        <DirectionClues direction="down" />
+      </div>
     </div>
   );
 }

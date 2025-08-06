@@ -29,7 +29,7 @@ export default function SingleClues() {
   }
 
   return focused ? (
-    <div className="w-full p-2 bg-[#FCD666] flex justify-center gap-4 md:hidden">
+    <div className="w-full p-2 bg-[#FCD666] flex justify-between gap-4 lg:hidden">
       <img
         src="/assets/chevron-right.svg"
         alt=""
