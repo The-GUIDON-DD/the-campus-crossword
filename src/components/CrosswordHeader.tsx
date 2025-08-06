@@ -21,19 +21,19 @@ export default function CrosswordHeader({
 }: CrosswordHeaderProps) {
   return (
     <>
-      <header className="crossword-header flex lg:flex-row justify-between items-center w-full lg:p-0 lg:mb-8 h-[50px] gap-x-4">
-        <section className="timer flex flex-row gap-2 w-25 justify-center items-center font-bold text-white font-body rounded-3xl bg-[#3A6B9F] px-5 p-3">
+      <header className="crossword-header flex flex-row justify-between items-stretch w-full mb-8 h-[50px]">
+        <section className="timer flex flex-row gap-2 items-center font-bold text-white font-body rounded-3xl bg-[#3A6B9F] px-5 p-3">
           <button onClick={toggleTime}>
             {timerOn ? <IoMdPause /> : <IoMdPlay />}
           </button>
           <Timer ref={timerRef} />
         </section>
         <section>
-          <h1 className="font-display font-medium text-xl lg:text-3xl text-shadow-lg text-white">
+          <h1 className="font-display font-medium text-3xl text-shadow-lg text-white">
             {`DAY ${dayNumber}: ${theme}`}
           </h1>
         </section>
-        <section className="flex-row items-center justify-end gap-4 text-white hidden lg:flex">
+        <section className="flex flex-row items-center justify-end gap-4 text-white">
           <Link to={`/game/${getDay()}/close`}>
             <p className="bg-[#1C4480]/50 p-3 px-5 rounded-3xl font-normal font-body hover:bg-[rgba(28,68,128,0.8)] duration-300 ease-in-out">
               Submit
