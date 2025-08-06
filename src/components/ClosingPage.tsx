@@ -2,9 +2,11 @@ import { useContext, useState } from "react";
 import { CrosswordContext } from "@jaredreisinger/react-crossword";
 import ShareResults from "./ShareResults";
 import { useParams } from "react-router";
+import { useNavigate } from "react-router";
 
 function ClosingPage({ goToShare }) {
   const { gameIndex } = useParams();
+  const navigate = useNavigate();
 
   return (
     <div className="flex flex-col justify-center items-center min-h-screen">
@@ -54,7 +56,7 @@ function ClosingPage({ goToShare }) {
         View Score
       </button>
       <button
-        onClick={goToShare}
+        onClick={() => navigate("/")}
         className="border-[1px] border-white text-white rounded-4xl mt-4 px-8 py-3 backdrop-blur-xs"
       >
         Return to Home

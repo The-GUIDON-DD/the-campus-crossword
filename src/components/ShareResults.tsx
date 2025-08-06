@@ -1,5 +1,6 @@
 import React from "react";
 import resultsData from "../data/results.json";
+import { useNavigate } from "react-router";
 
 const getFinalMessage = (day: number, score: number) => {
   const dayResult = resultsData.find((result) => result.day === day);
@@ -29,6 +30,8 @@ interface ShareResultsProps {
 }
 
 const ShareResults: React.FC<ShareResultsProps> = ({ day, score }) => {
+  const navigate = useNavigate();
+
   const { result, message } = getFinalMessage(day, score);
 
   function shareResult() {
@@ -47,16 +50,22 @@ const ShareResults: React.FC<ShareResultsProps> = ({ day, score }) => {
   return (
     <div className="flex flex-col justify-center items-center min-h-screen">
       <div className="flex gap-5 text-black text-left rounded-2xl">
-        <div className="bg-[#FCD666] rounded-xl p-15 gap-2 flex flex-col items-left m-4 max-w-85 shadow-sm text-center text-2xl">
-          <p className="font-bold mb-4">{result}</p>
-          <p>{message}</p>
+        <div className="bg-[rgba(19,62,128,0.5)] rounded-xl p-15 gap-2 flex flex-col items-left m-4 max-w-85 shadow-sm text-center text-2xl backdrop-blur-xs text-white">
+          <p className="font-display mb-4 font-[500] text-4xl">{result}</p>
+          <p className="font-body">{message}</p>
         </div>
       </div>
       <button
         onClick={shareResult}
-        className="bg-primary text-white py-1 px-5 rounded-sm mt-2 lg:mt-6 w-60"
+        className="bg-[rgba(19,62,128,0.5)] text-white rounded-4xl mt-2 lg:mt-6 backdrop-blur-xs px-8 py-3"
       >
         Share
+      </button>
+      <button
+        onClick={() => navigate("/")}
+        className="border-[1px] border-white text-white rounded-4xl mt-4 px-8 py-3 backdrop-blur-xs"
+      >
+        Return to Home
       </button>
     </div>
   );
