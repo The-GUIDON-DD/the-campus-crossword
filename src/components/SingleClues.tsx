@@ -31,7 +31,7 @@ export default function SingleClues({ day }) {
   }
 
   return focused ? (
-    <div className="w-full bg-[rgba(28,68,128,0.5)] flex justify-between lg:hidden font-body text-white backdrop-blur-xs mt-4 px-4 rounded-sm">
+    <div className="w-full bg-[rgba(28,68,128,0.5)] flex justify-between items-center lg:hidden font-body text-white backdrop-blur-xs mt-4 px-4 rounded-sm">
       <img
         src="/assets/chevron-right.svg"
         alt=""
