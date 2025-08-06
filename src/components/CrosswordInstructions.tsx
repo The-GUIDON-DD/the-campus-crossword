@@ -1,42 +1,37 @@
-function CrosswordInstructions({ onClose }) {
+import { Link } from "react-router";
+import { IoIosArrowBack } from "react-icons/io";
+
+function CrosswordInstructions() {
   return (
     <>
-      <div className="absolute inset-0 flex justify-center items-center">
-        <div className="flex-col gap-5 text-black text-left border-2 border-[#FCD666] rounded-3xl transform scale-75 -translate-y-30">
-          <div className="bg-[#FCD666] rounded-2xl px-10 py-10 flex flex-col items-left m-4 w-170 shadow-sm relative">
-            <img
-              onClick={onClose}
-              src="/assets/close.svg"
-              alt="Close"
-              className="w-7 h-7 absolute top-5 right-5 cursor-pointer"
-            />
-            <h2 className="text-[24px] font-bold">How to Play</h2>
-            <p className="text-base mb-5">
-              The Campus Crossword will have three releases. Each puzzle will
-              have different difficulty levels and categories, featuring terms
-              used in a campus setting.
-            </p>
-            <ul className="ml-3 list-disc pl-6">
-              <li className="mb-2">
-                In each crossword, words will be arranged down or accross, and
-                the player must guess each word correctly to complete the level.
-              </li>
-              <li className="mb-2">
-                Each word will include a clue and description that can help the
-                player guess the correct answer.
-              </li>
-              <li className="mb-5">
-                Answers containing multiple words must be typed out in all caps
-                with no spaces. Do not include punctuation marks in your guess,
-                if any.
-              </li>
-            </ul>
-            <p>
-              The player will be timed and scored according to how many clues
-              they answer correctly or incorrectly.
-            </p>
-          </div>
-        </div>
+      <div className="w-200 bg-primary/50 font-body text-white rounded-2xl gap-5 px-10 py-8 flex flex-col items-left shadow-sm relative backdrop-blur-xs scale-90">
+        <Link to="/">
+          <IoIosArrowBack className="absolute top-10 right-10 scale-200" />
+        </Link>
+        <h2 className="text-4xl -mb-3 font-display font-medium">How to Play</h2>
+        <p className="text-base">
+          The Campus Crossword will have three releases. Each puzzle will have
+          different difficulty levels and categories, featuring terms used in a
+          campus setting.
+        </p>
+        <ul className="ml-3 list-disc pl-6">
+          <li className="mb-3">
+            In each crossword, words will be arranged down or accross, and the
+            player must guess each word correctly to complete the level.
+          </li>
+          <li className="mb-3">
+            Each word will include a clue and description that can help the
+            player guess the correct answer.
+          </li>
+          <li className="mb-3">
+            Answers containing multiple words must be typed out in all caps with
+            no spaces. Do not include punctuation marks in your guess, if any.
+          </li>
+        </ul>
+        <p>
+          The player will be timed and scored according to how many clues they
+          answer correctly or incorrectly.
+        </p>
       </div>
     </>
   );
