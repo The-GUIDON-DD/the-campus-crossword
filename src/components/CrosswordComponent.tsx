@@ -1,6 +1,8 @@
 import { CrosswordGrid, DirectionClues } from "@jaredreisinger/react-crossword";
 import "./CrosswordComponent.css";
 import SingleClues from "./SingleClues.js";
+import { Link } from "react-router";
+import { getDay } from "../utils/utils.js";
 
 function CrosswordComponent() {
   return (
@@ -10,6 +12,11 @@ function CrosswordComponent() {
           <CrosswordGrid />
         </div>
         <SingleClues />
+        <Link to={`/game/${getDay()}/close`}>
+          <button className="bg-[rgba(19,62,128,0.5)] text-white rounded-4xl mt-4 px-8 py-3 backdrop-blur-xs">
+            Submit
+          </button>
+        </Link>
       </div>
       <div className="hidden lg:flex">
         <DirectionClues direction="across" />
