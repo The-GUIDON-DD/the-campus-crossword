@@ -1,6 +1,5 @@
 import React from "react";
 import resultsData from "../data/results.json";
-import { useNavigate } from "react-router";
 
 const getFinalMessage = (day: number, score: number) => {
   const dayResult = resultsData.find((result) => result.day === day);
@@ -30,8 +29,6 @@ interface ShareResultsProps {
 }
 
 const ShareResults: React.FC<ShareResultsProps> = ({ day, score }) => {
-  const navigate = useNavigate();
-
   const { result, message } = getFinalMessage(day, score);
 
   function shareResult() {
@@ -56,7 +53,7 @@ const ShareResults: React.FC<ShareResultsProps> = ({ day, score }) => {
       </div>
       <button
         onClick={shareResult}
-        className="px-7 py-2 rounded-full bg-[rgba(28,68,128,0.5)] hover:bg-[rgba(28,68,128,0.8)] shadow-[0_4px_12px_0_rgba(0,0,0,0.2)] duration-300 ease-in-out backdrop-blur-sm hover:text-white mt-10 font-footer"
+        className="px-7 py-2 rounded-full bg-[rgba(28,68,128,0.5)] hover:bg-[rgba(28,68,128,0.8)] shadow-[0_4px_12px_0_rgba(0,0,0,0.2)] duration-300 ease-in-out backdrop-blur-sm hover:text-white mt-5 font-footer"
       >
         Share
       </button>
