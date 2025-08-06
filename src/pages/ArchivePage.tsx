@@ -18,12 +18,12 @@ export default function ArchivePage() {
         {data.map(
           (e, ix) =>
             ix < daysToShow && (
-              <NavLink className="w-7/12" to={`/game/${ix}`}>
+              <NavLink to={`/game/${ix}`}>
                 <DayCard
                   day={ix}
                   key={ix}
                   theme={e.theme}
-                  icon={`/assets/dayicons/Day${ix + 1}.svg`}
+                  icon={`/assets/dayicons/day${ix + 1}.svg`}
                 />
               </NavLink>
             ),
