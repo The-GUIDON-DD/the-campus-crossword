@@ -57,12 +57,12 @@ function CloseShare() {
   }
 
   return (
-    <section className="flex flex-col items-center justify-center size-full text-white">
+    <section className="flex flex-col items-center justify-center size-full min-h-screen text-white backdrop-blur-xs">
       <img src="/assets/LogoLongWhite.svg" alt="" />
-      <h1 className="uppercase font-display text-7xl text-shadow-[0_2px_15px_rgba(8,25,63,0.3)] font-semibold">
+      <h1 className="uppercase font-display text-7xl text-shadow-[0_2px_15px_rgba(8,25,63,0.3)] font-semibold mt-8">
         BLUE-LINGO
       </h1>
-      <h2 className="capitalize font-display text-6xl text-shadow-[0_2px_15px_rgba(8,25,63,0.3)] font-medium">
+      <h2 className="capitalize font-display text-6xl text-shadow-[0_2px_15px_rgba(8,25,63,0.3)] font-medium text-center">
         The Campus Crossword
       </h2>
       {page == "close" ? (

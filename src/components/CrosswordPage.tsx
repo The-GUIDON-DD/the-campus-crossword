@@ -48,11 +48,11 @@ function CrosswordPage() {
 
   return (
     <>
-      <section className="flex flex-row w-full px-20 py-10 pb-0 items-center justify-between">
+      <section className="flex flex-row flex-wrap w-full px-20 items-center  justify-center md:justify-between">
         <Link to="/">
           <section className="flex flex-row">
             <img
-              className="m-2 drop-shadow-lg"
+              className="m-2 drop-shadow-lg h-20"
               src="/assets/IconLight.svg"
             ></img>
           </section>
