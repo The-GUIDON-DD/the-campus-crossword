@@ -1,7 +1,7 @@
 function CrosswordInstructions({ onClose }) {
   return (
     <>
-      <div className="absolute inset-0 flex justify-center items-center">
+      <div className="absolute w-screen h-screen z-10 top-0 left-0 flex justify-center items-center backdrop-blur-xs">
         <div className="flex-col gap-5 text-black text-left border-2 border-[#FCD666] rounded-3xl transform scale-75 -translate-y-30">
           <div className="bg-[#FCD666] rounded-2xl px-10 py-10 flex flex-col items-left m-4 w-170 shadow-sm relative">
             <img
