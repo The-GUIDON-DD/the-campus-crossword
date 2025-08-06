@@ -48,18 +48,14 @@ const ShareResults: React.FC<ShareResultsProps> = ({ day, score }) => {
   }
 
   return (
-    <div className="flex flex-col justify-center items-center min-h-screen text-white">
-      <p className="text-9xl font-[500] font-display">BLUE-LINGO</p>
-      <p className="text-7xl font-[500] font-display">THE CAMPUS CROSSWORD</p>
-      <div className="flex gap-5 text-black text-left rounded-2xl">
-        <div className="bg-[rgba(19,62,128,0.5)] rounded-xl p-15 gap-2 flex flex-col items-left m-4 max-w-85 shadow-sm text-center text-2xl backdrop-blur-xs text-white">
-          <p className="font-display mb-4 font-[500] text-4xl">{result}</p>
-          <p className="font-body">{message}</p>
-        </div>
+    <div className="flex flex-col w-7/12 justify-center items-center mt-10">
+      <div className="flex flex-col items-center justify-center backdrop-blur-sm shadow-[0_3px_10px_0_rgba(0,0,0,0.2)] w-6/12 gap-1 bg-[rgba(19,62,128,0.5)] rounded-2xl text-white text-center px-4 py-16">
+        <h1 className="mb-4 font-display text-4xl font-medium">{result}</h1>
+        <p className="font-footer text-lg">{message}</p>
       </div>
       <button
         onClick={shareResult}
-        className="bg-[rgba(19,62,128,0.5)] rounded-4xl mt-2 lg:mt-6 backdrop-blur-xs px-8 py-3"
+        className="px-7 py-2 rounded-full bg-[rgba(28,68,128,0.5)] hover:bg-[rgba(28,68,128,0.8)] shadow-[0_4px_12px_0_rgba(0,0,0,0.2)] duration-300 ease-in-out backdrop-blur-sm hover:text-white mt-5 font-footer"
       >
         Share
       </button>

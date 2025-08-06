@@ -8,16 +8,16 @@ export default function DayCard({
   icon: string;
 }) {
   return (
-    <article className="size-full rounded-2xl border-2 border-accent p-5">
-      <div className="text-black size-full bg-accent rounded-lg shadow-md p-12">
-        <h1 className="w-full text-center pb-5">Day {day + 1}</h1>
-        <h2 className="w-full text-center pb-5">{theme}</h2>
-        <img
-          src={icon}
-          alt=""
-          className="h-30 w-full object-contain object-center"
-        />
-      </div>
+    <article className="w-70 rounded-2xl bg-primary/50 backdrop-blur-xs shadow-[0_4px_12px_0_rgba(0,0,0,0.2)] hover:bg-[rgba(28,68,128,0.8)] p-5 duration-300 ease-in-out">
+      <h1 className="w-full text-center pb-5 font-display text-3xl">
+        Day {day + 1}
+      </h1>
+      <h2 className="w-full text-center pb-5 font-display text-2xl">{theme}</h2>
+      <img
+        src={icon}
+        alt=""
+        className="h-30 w-full object-contain object-center"
+      />
     </article>
   );
 }

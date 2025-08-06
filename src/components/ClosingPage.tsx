@@ -1,8 +1,8 @@
 import { useContext, useState } from "react";
 import { CrosswordContext } from "@jaredreisinger/react-crossword";
 import ShareResults from "./ShareResults";
-import { useParams } from "react-router";
 import { useNavigate } from "react-router";
+import { useParams, Link } from "react-router";
 
 function ClosingPage({ goToShare }) {
   const { gameIndex } = useParams();
@@ -13,9 +13,9 @@ function ClosingPage({ goToShare }) {
       <p className="text-9xl font-[500] font-display">BLUE-LINGO</p>
       <p className="text-7xl font-[500] font-display">THE CAMPUS CROSSWORD</p>
       <div className="flex text-left rounded-2xl">
-        <div className="bg-[rgba(19,62,128,0.5)] rounded-xl p-10 lg:px-25 lg:py-15 flex flex-col items-left m-4 max-w-150 lg:max-w-200 shadow-sm text-center backdrop-blur-xs">
+        <div className="bg-[rgba(19,62,128,0.5)] rounded-xl p-10 lg:px-25 lg:py-15 flex flex-col items-left m-4 max-w-150 lg:max-w-200 text-center backdrop-blur-sm shadow-[0_3px_10px_0_rgba(0,0,0,0.2)] ">
           {gameIndex < 2 && (
-            <p className="font-display font-[500] mb-8 text-4xl">
+            <p className="font-display font-medium mb-8 text-4xl">
               Good job, Atenean!
             </p>
           )}
@@ -53,7 +53,7 @@ function ClosingPage({ goToShare }) {
       </div>
       <button
         onClick={goToShare}
-        className="bg-[rgba(19,62,128,0.5)] text-white rounded-4xl mt-4 px-8 py-3 backdrop-blur-xs"
+        className="px-7 py-2 rounded-full bg-[rgba(28,68,128,0.5)] hover:bg-[rgba(28,68,128,0.8)] shadow-[0_4px_12px_0_rgba(0,0,0,0.2)] duration-300 ease-in-out backdrop-blur-sm hover:text-white mt-5 font-footer"
       >
         View Score
       </button>
@@ -91,11 +91,27 @@ function CloseShare() {
     setPage("share");
   }
 
-  if (page == "close") {
-    return <ClosingPage goToShare={goToShare} />;
-  } else {
-    return <ShareResults day={parseInt(gameIndex) + 1} score={getScore()} />;
-  }
+  return (
+    <section className="flex flex-col items-center justify-center size-full text-white">
+      <img src="/assets/LogoLongWhite.svg" alt="" />
+      <h1 className="uppercase font-display text-7xl text-shadow-[0_2px_15px_rgba(8,25,63,0.3)] font-semibold">
+        BLUE-LINGO
+      </h1>
+      <h2 className="capitalize font-display text-6xl text-shadow-[0_2px_15px_rgba(8,25,63,0.3)] font-medium">
+        The Campus Crossword
+      </h2>
+      {page == "close" ? (
+        <ClosingPage goToShare={goToShare} />
+      ) : (
+        <ShareResults day={parseInt(gameIndex) + 1} score={getScore()} />
+      )}
+      <Link to="/">
+        <p className="px-7 py-2 rounded-full border-white border bg-transparent text-white hover:text-white font-footer my-4">
+          Return to Home
+        </p>
+      </Link>
+    </section>
+  );
 }
 
 export default CloseShare;
