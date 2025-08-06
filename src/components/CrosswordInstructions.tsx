@@ -4,11 +4,15 @@ import { IoIosArrowBack } from "react-icons/io";
 function CrosswordInstructions() {
   return (
     <>
-      <div className="w-200 bg-primary/50 font-body text-white rounded-2xl gap-5 px-10 py-8 flex flex-col items-left shadow-sm relative backdrop-blur-xs scale-90">
-        <Link to="/">
-          <IoIosArrowBack className="absolute top-10 right-10 scale-200" />
-        </Link>
-        <h2 className="text-4xl -mb-3 font-display font-medium">How to Play</h2>
+      <div className="w-200 max-w-[90dvw] bg-primary/50 font-body text-white rounded-2xl gap-5 px-10 py-8 flex flex-col items-left shadow-sm relative backdrop-blur-xs scale-90">
+        <section className="flex flex-row justify-between items-center mb-5">
+          <h2 className="text-4xl -mb-3 font-display font-medium">
+            How to Play
+          </h2>
+          <Link to="/">
+            <IoIosArrowBack className="scale-200" />
+          </Link>
+        </section>
         <p className="text-base">
           The Campus Crossword will have three releases. Each puzzle will have
           different difficulty levels and categories, featuring terms used in a
