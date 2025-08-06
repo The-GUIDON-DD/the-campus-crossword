@@ -74,12 +74,12 @@ function CrosswordPage() {
           theme={{
             allowNonSquare: true,
             gridBackground: "rgba(0, 0, 0, 0.15)",
-            cellBackground: "white",
+            cellBackground: "rgba(28,68,128,0.2)",
             cellBorder: "#444444",
-            textColor: "#444444",
+            textColor: "white",
             numberColor: "#444444",
             focusBackground: "#3A6B9F",
-            highlightBackground: "#A1ADBE",
+            highlightBackground: "rgba(28,68,128,0.5)",
           }}
         >
           <section className="w-full p-10">
