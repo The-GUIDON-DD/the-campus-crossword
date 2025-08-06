@@ -29,7 +29,7 @@ export default function SingleClues() {
   }
 
   return focused ? (
-    <div className="w-full px-2 bg-[rgba(28,68,128,0.5)] flex justify-between lg:hidden font-body text-white backdrop-blur-xs mt-4">
+    <div className="w-full bg-[rgba(28,68,128,0.5)] flex justify-between lg:hidden font-body text-white backdrop-blur-xs mt-4">
       <img
         src="/assets/chevron-right.svg"
         alt=""
