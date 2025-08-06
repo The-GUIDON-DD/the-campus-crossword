@@ -1,11 +1,12 @@
 import { CrosswordProvider } from "@jaredreisinger/react-crossword";
-import { Outlet, Link } from "react-router";
+import { Outlet, Link, useOutletContext } from "react-router";
 import { IconContext } from "react-icons";
 import { FiInstagram } from "react-icons/fi";
 import { FaFacebookF } from "react-icons/fa";
 import { FaXTwitter, FaTiktok } from "react-icons/fa6";
 
 export default function ClosingLayout() {
+  const { timer } = useOutletContext();
   return (
     <div className="w-full h-dvh flex flex-col gap-0">
       <main className="text-black w-full flex flex-col items-center grow">
@@ -17,9 +18,9 @@ export default function ClosingLayout() {
           <h2 className="capitalize font-display text-6xl text-shadow-[0_2px_15px_rgba(8,25,63,0.3)] font-medium text-center">
             The Campus Crossword
           </h2>
-          <Outlet />
+          <Outlet context={{ timer }} />
           <Link to="/">
-            <p className="px-7 py-2 rounded-full border-white border bg-transparent text-white hover:text-white font-footer my-4">
+            <p className="px-7 py-2 rounded-full border-white border bg-transparent text-white hover:text-white font-footer my-4 hover:bg-[rgba(28,68,128,0.5)] duration-300 ease-in-out backdrop-blur-sm">
               Return to Home
             </p>
           </Link>

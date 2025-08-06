@@ -1,7 +1,7 @@
 import { CrosswordProvider } from "@jaredreisinger/react-crossword";
 import { Outlet, useNavigate, useParams } from "react-router";
 import data from "./data/crosswords.json";
-import { useRef, useEffect } from "react";
+import { useRef, useEffect, useState } from "react";
 import { getDay } from "./utils/utils";
 
 export default function CrosswordLayout() {
@@ -9,6 +9,8 @@ export default function CrosswordLayout() {
   const crosswordRef = useRef(null);
   const { gameIndex } = useParams();
   const game = data[gameIndex].crossword;
+  const [timer, setTimer] = useState(0);
+
   if (getDay() < parseInt(gameIndex)) {
     navigate("/");
   }
@@ -18,8 +20,8 @@ export default function CrosswordLayout() {
     }
   }, []);
   return (
-    <CrosswordProvider data={game} ref={crosswordRef}>
-      <Outlet />
+    <CrosswordProvider data={game} ref={crosswordRef} useStorage={true}>
+      <Outlet context={{ timer, setTimer }} />
     </CrosswordProvider>
   );
 }

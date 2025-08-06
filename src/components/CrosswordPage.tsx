@@ -93,7 +93,7 @@ function CrosswordPage() {
           </section>
         </main>
         <footer className="hidden lg:flex items-center grow-0 pl-4 w-screen h-8 py-2 bg-[rgba(19,62,128,0.6)] backdrop-blur-xs">
-          <p className="w-full text-white text-center font-footer">
+          <p className="w-full text-white text-center font-footer font-semibold">
             Written by Bree Bernabe and Alekxie Castaños, Designed by Shami
             Sawalha, Developed by Paige Carbonell, Cheska Huang, and Abby
             Montayre
