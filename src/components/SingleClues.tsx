@@ -29,21 +29,23 @@ export default function SingleClues() {
   }
 
   return focused ? (
-    <div className="w-full p-2 bg-[#FCD666] flex justify-between gap-4 lg:hidden">
+    <div className="w-full px-2 bg-[rgba(28,68,128,0.5)] flex justify-between lg:hidden font-body text-white backdrop-blur-xs mt-4">
       <img
         src="/assets/chevron-right.svg"
         alt=""
-        className={`scale-x-[-1] cursor-pointer`}
+        className={`scale-x-[-1] cursor-pointer w-10 shrink-0`}
         onClick={() => {
           handleQuestionChange("prev");
         }}
       />
-      {currentNumber}-{currentDirection}:{" "}
-      {data[0].crossword[currentDirection][currentNumber].clue}
+      <p className="py-2 mx-4 text-center">
+        {currentNumber}-{currentDirection}:{" "}
+        {data[0].crossword[currentDirection][currentNumber].clue}
+      </p>
       <img
         src="/assets/chevron-right.svg"
         alt=""
-        className="cursor-pointer"
+        className="cursor-pointer w-10 shrink-0"
         onClick={() => {
           handleQuestionChange("next");
         }}
