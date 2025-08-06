@@ -46,7 +46,7 @@ function CrosswordPage() {
 
   return (
     <>
-      <section className="rounded-3xl bg-[#99A7B0]/30 m-5 backdrop-blur-xs">
+      <section className="m-20 mx-5 rounded-3xl bg-[#99A7B0]/30 backdrop-blur-xs">
         {!timerOn && <PausedModal startTimer={toggleTime} />}
         <ThemeProvider
           theme={{

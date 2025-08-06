@@ -7,7 +7,7 @@ function CrosswordComponent() {
       <section className="w-3/6 m-5">
         <CrosswordGrid />
       </section>
-      <section className="w-1/2 flex flex-row">
+      <section className="w-1/2 m-2 flex flex-row">
         <div className="flex flex-col">
           <DirectionClues direction="across" />
         </div>
