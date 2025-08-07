@@ -18,6 +18,7 @@ export default function CrosswordHeader({
   timerOn,
   dayNumber,
   theme,
+  showExitModal,
 }: CrosswordHeaderProps) {
   const navigate = useNavigate();
 
@@ -47,11 +48,12 @@ export default function CrosswordHeader({
           >
             Submit
           </button>
-          <Link to="/">
-            <p className="bg-[#1C4480]/50 p-3 px-6 rounded-3xl font-normal font-body hover:bg-[rgba(28,68,128,0.8)] duration-300 ease-in-out">
-              Exit
-            </p>
-          </Link>
+          <button
+            onClick={showExitModal}
+            className="px-7 py-3 rounded-full border-white border bg-transparent  hover:text-white hover:bg-[rgba(28,68,128,0.5)] duration-300 ease-in-out backdrop-blur-sm font-body"
+          >
+            Exit
+          </button>
         </section>
       </header>
     </>
