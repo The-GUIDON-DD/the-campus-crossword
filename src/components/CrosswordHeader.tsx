@@ -50,7 +50,7 @@ export default function CrosswordHeader({
           </button>
           <button
             onClick={showExitModal}
-            className="px-7 py-3 rounded-full border-white border bg-transparent  hover:text-white hover:bg-[rgba(28,68,128,0.5)] duration-300 ease-in-out backdrop-blur-sm font-body"
+            className="px-7 py-3 rounded-full border-white border bg-transparent  hover:text-white hover:bg-[rgba(146,146,146,0.7)] hover:border-white duration-300 ease-in-out backdrop-blur-sm font-body"
           >
             Exit
           </button>
