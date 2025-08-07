@@ -34,12 +34,12 @@ export default function Home() {
             </Link>
             <section className="flex gap-2">
               <Link to="/archives">
-                <p className="px-7 py-2 rounded-full border-white border bg-transparent shadow-[0_4px_12px_0_rgba(0,0,0,0.2)] hover:text-white hover:bg-[rgba(28,68,128,0.5)] duration-300 ease-in-out backdrop-blur-sm">
+                <p className="px-7 py-2 rounded-full border-white border bg-transparent shadow-[0_4px_12px_0_rgba(0,0,0,0.2)] hover:text-white hover:bg-[rgba(146,146,146,0.7)] duration-300 ease-in-out backdrop-blur-sm">
                   See All Games
                 </p>
               </Link>
               <Link to="/instructions">
-                <p className="px-7 py-2 rounded-full border-white border bg-transparent shadow-[0_4px_12px_0_rgba(0,0,0,0.2)] hover:text-white hover:bg-[rgba(28,68,128,0.5)] duration-300 ease-in-out backdrop-blur-sm">
+                <p className="px-7 py-2 rounded-full border-white border bg-transparent shadow-[0_4px_12px_0_rgba(0,0,0,0.2)] hover:text-white hover:bg-[rgba(146,146,146,0.7)]  duration-300 ease-in-out backdrop-blur-sm">
                   How To Play
                 </p>
               </Link>

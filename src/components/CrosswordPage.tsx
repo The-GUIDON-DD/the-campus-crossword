@@ -118,10 +118,12 @@ function CrosswordPage() {
           </section>
         </main>
         <footer className="hidden lg:flex items-center grow-0 pl-4 w-screen h-8 py-2 bg-[rgba(19,62,128,0.6)] backdrop-blur-xs">
-          <p className="w-full text-white text-center font-footer font-semibold">
-            Written by Bree Bernabe and Alekxie Castaños, Designed by Shami
-            Sawalha, Developed by Paige Carbonell, Cheska Huang, and Abby
-            Montayre
+          <p className="text-white text-center w-full font-footer font-normal">
+            Written by <strong>Bree Bernabe</strong> and{" "}
+            <strong>Alekxie Castaños</strong>, Designed by{" "}
+            <strong>Shami Sawalha</strong>, Developed by{" "}
+            <strong>Paige Carbonell</strong>, <strong>Cheska Huang</strong>, and{" "}
+            <strong>Abby Montayre</strong>
           </p>
         </footer>
       </div>
