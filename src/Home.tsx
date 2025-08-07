@@ -22,7 +22,8 @@ export default function Home() {
               crossword puzzles, curated for and about the Ateneo.
             </p>
             <p>
-              Freshman or not, challenge and ask yourself:&ensp;
+              Freshman or not, challenge and ask yourself:
+              <br />
               <strong>how well do you really know our Blue-lingo?</strong>
             </p>
           </section>

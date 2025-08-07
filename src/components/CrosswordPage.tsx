@@ -63,7 +63,7 @@ function CrosswordPage() {
               </section>
             </Link>
             <Link to="/archives">
-              <p className="px-7 py-2 rounded-full border-white border bg-transparent shadow-[0_4px_12px_0_rgba(0,0,0,0.2)] hover:text-white font-footer">
+              <p className="px-7 py-2 rounded-full border-white border bg-transparent shadow-[0_4px_12px_0_rgba(0,0,0,0.2)] duration-300 ease-in-out hover:bg-[rgba(146,146,146,0.7)] hover:text-white font-footer">
                 See All Games
               </p>
             </Link>
