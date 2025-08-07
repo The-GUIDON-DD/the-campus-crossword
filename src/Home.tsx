@@ -26,7 +26,7 @@ export default function Home() {
               <strong>how well do you really know our Blue-lingo?</strong>
             </p>
           </section>
-          <section className="w-5/12 mt-5 flex flex-col items-center font-footer gap-y-5 gap-x-2">
+          <section className="w-full mt-5 flex flex-col items-center font-footer gap-y-5 gap-x-2">
             <Link to={`/game/${getDay()}`}>
               <p className="px-7 py-2 rounded-full bg-[rgba(28,68,128,0.5)] hover:bg-[rgba(28,68,128,0.8)] shadow-[0_4px_12px_0_rgba(0,0,0,0.2)] duration-300 ease-in-out backdrop-blur-sm hover:text-white">
                 Play Today's Crossword
