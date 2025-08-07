@@ -5,7 +5,7 @@ export default function PausedModal({ startTimer }) {
         <h1 className="font-display text-5xl mb-12">Your game is paused.</h1>
         <button
           onClick={startTimer}
-          className="px-7 py-2 rounded-full bg-[rgba(28,68,128,0.8)] shadow-[0_4px_12px_0_rgba(0,0,0,0.2)] duration-300 ease-in-out backdrop-blur-sm hover:text-white font-body"
+          className="px-7 py-2 rounded-full bg-[rgba(28,68,128,0.8)] shadow-[0_4px_12px_0_rgba(0,0,0,0.2)] duration-300 ease-in-out backdrop-blur-sm hover:text-white border border-transparent hover:border-white font-body"
         >
           Continue
         </button>

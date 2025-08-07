@@ -7,10 +7,13 @@ import CrosswordHeader from "./CrosswordHeader";
 import PausedModal from "./PausedModal";
 import { Link } from "react-router";
 import type { RefObject } from "react";
+import ExitModal from "./ExitModal";
 
 function CrosswordPage() {
   const timerRef = useRef<any>(null);
   const [timerOn, setTimer] = useState(true);
+  const [exitVisible, setExitVisible] = useState(false);
+  const [pausedVisible, setPausedVisible] = useState(false);
   const { gameIndex } = useParams();
 
   function toggleTime() {
@@ -66,26 +69,48 @@ function CrosswordPage() {
             </Link>
           </section>
           <section className="m-5 w-10/12 rounded-3xl bg-[#99A7B0]/30 backdrop-blur-sm shadow-[0_4px_12px_0_rgba(0,0,0,0.2)]">
-            {!timerOn && <PausedModal startTimer={toggleTime} />}
+            {pausedVisible && !exitVisible && (
+              <PausedModal
+                startTimer={() => {
+                  toggleTime();
+                  setPausedVisible(false);
+                }}
+              />
+            )}
+            {exitVisible && !pausedVisible && (
+              <ExitModal
+                hideExitModal={() => {
+                  toggleTime();
+                  setExitVisible(false);
+                }}
+              />
+            )}
             <ThemeProvider
               theme={{
                 allowNonSquare: true,
-                gridBackground: "rgba(0, 0, 0, 0.15)",
-                cellBackground: "rgba(28,68,128,0.2)",
+                gridBackground: "rgba(28, 68, 128, 0.15)",
+                cellBackground: "rgba(28,68,128,0.1)",
                 cellBorder: "#444444",
                 textColor: "white",
                 numberColor: "#444444",
                 focusBackground: "#3A6B9F",
-                highlightBackground: "rgba(28,68,128,0.5)",
+                highlightBackground: "rgba(28,68,128,0.7)",
               }}
             >
               <section className="w-full p-10">
                 <CrosswordHeader
                   timerRef={timerRef}
                   timerOn={timerOn}
-                  toggleTime={toggleTime}
+                  toggleTime={() => {
+                    setPausedVisible(true);
+                    toggleTime();
+                  }}
                   dayNumber={index + 1}
                   theme={data[index].theme}
+                  showExitModal={() => {
+                    toggleTime();
+                    setExitVisible(true);
+                  }}
                 />
                 <CrosswordComponent day={gameIndex} />
               </section>

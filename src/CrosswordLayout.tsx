@@ -20,7 +20,7 @@ export default function CrosswordLayout() {
     }
   }, []);
   return (
-    <CrosswordProvider data={game} ref={crosswordRef} useStorage={true}>
+    <CrosswordProvider data={game} ref={crosswordRef} useStorage={false}>
       <Outlet context={{ timer, setTimer }} />
     </CrosswordProvider>
   );
