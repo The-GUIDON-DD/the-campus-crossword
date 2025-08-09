@@ -1,6 +1,5 @@
-import React, { useContext, useEffect, useState } from "react";
+import React, { useContext } from "react";
 import resultsData from "../data/results.json";
-import data from "../data/crosswords.json";
 import { useOutletContext, useParams } from "react-router";
 import { CrosswordContext } from "@jaredreisinger/react-crossword";
 import { formatTime } from "../utils/utils";
@@ -34,111 +33,39 @@ interface ShareResultsProps {
 
 const ShareResults: React.FC<ShareResultsProps> = ({ day, score }) => {
   const { result, message } = getFinalMessage(day, score);
-  const [shareReady, setShareReady] = useState(false);
   const ctx = useOutletContext();
 
-  function createShareCanvas() {
-    const canvas = document.getElementById("share-canvas");
-    const font = new FontFace(
-      "MDNichromeTest",
-      "url('/assets/fonts/md-nichrome-test-cdnfonts/MDNichromeTest-Dark.otf')",
-    );
-    console.log("canvas set up");
-
-    font.load().then((font) => {
-      document.fonts.add(font);
-      const timeStr = formatTime(ctx.timer);
-      const total =
-        Object.keys(data[day - 1].crossword.across).length +
-        Object.keys(data[day - 1].crossword.down).length;
-
-      const canvasctx = canvas.getContext("2d");
-      if (!canvasctx) {
-        return canvas;
-      }
-      const image = new Image(540, 960);
-      image.src = "/assets/Share Template.png";
-      image.onload = () => {
-        canvasctx.drawImage(image, 0, 0);
-        canvasctx.font = "48px MDNichromeTest";
-        canvasctx.fillStyle = "white";
-        canvasctx.shadowColor = "rgba(8,25,63,0.3)";
-        canvasctx.shadowOffsetY = 2;
-        canvasctx.shadowBlur = 15;
-        canvasctx.fillText(timeStr, 215, 450);
-        canvasctx.font = "20px MDNichromeTest";
-        canvasctx.shadowColor = "rgba(8,25,63,0)";
-        canvasctx.fillText(`${score} out of ${total}`, 235, 375);
-        canvasctx.fillText(`guessed correctly`, 204, 400);
-        setShareReady(true);
-      };
-    });
-  }
-
-  useEffect(() => createShareCanvas, [ctx]);
-
-  function downloadImage() {
-    const canvas: HTMLCanvasElement = document.getElementById("share-canvas");
-    const link = document.createElement("a");
-    link.download = "The Campus Crossword Share.png";
-    link.href = canvas.toDataURL("image/png", 1);
-    link.click();
-  }
-
   function shareResult() {
-    if (navigator.share && navigator.canShare) {
-      const canvas: HTMLCanvasElement = document.getElementById("share-canvas");
-      canvas.toBlob(
-        (blob) => {
-          const shareData = {
-            title: "Blue-lingo: The Campus Crossword",
-            files: [
-              new File([blob], "Blue-lingo: The Campus Crossword.png", {
-                type: blob.type,
-              }),
-            ],
-          };
-
-          if (navigator.canShare(shareData)) {
-            navigator.share(shareData);
-          } else {
-            downloadImage();
-          }
-        },
-        "image/png",
-        1,
-      );
+    const shareData = { text: `${result}\n${message}` };
+    if (
+      navigator.share &&
+      navigator.canShare &&
+      navigator.canShare(shareData)
+    ) {
+      navigator.share(shareData);
     } else {
-      downloadImage();
+      navigator.clipboard.writeText(`${result}\n${message}`);
     }
   }
 
   return (
-    <>
-      <canvas
-        id="share-canvas"
-        width={540}
-        height={960}
-        style={{ display: "none" }}
-      ></canvas>
-      <div className="flex flex-col justify-center items-center mt-10 mx-15">
-        <div className="flex flex-col items-center justify-center backdrop-blur-sm shadow-[0_3px_10px_0_rgba(0,0,0,0.2)] gap-1 bg-[rgba(19,62,128,0.5)] rounded-2xl text-white text-center px-8 py-16">
-          <h1 className="font-display text-4xl font-medium text-shadow-[0_2px_25px_rgba(8,25,63,0.3)]">
-            {result}
-          </h1>
-          <h2 className="font-display font-medium text-shadow-[0_2px_25px_rgba(8,25,63,0.3)] text-3xl">
-            {formatTime(ctx.timer)}
-          </h2>
-          <p className="font-footer text-lg">{message}</p>
-        </div>
-        <button
-          onClick={shareReady ? shareResult : undefined}
-          className={`px-7 py-2 rounded-full ${shareReady ? "bg-[rgba(28,68,128,0.5)]" : "bg-[rgba(146,146,146,0.7)]"} hover:bg-[rgba(28,68,128,0.8)] duration-300 ease-in-out backdrop-blur-sm hover:text-white mt-5 font-footer`}
-        >
-          Share
-        </button>
+    <div className="flex flex-col justify-center items-center mt-10 mx-15">
+      <div className="flex flex-col items-center justify-center backdrop-blur-sm shadow-[0_3px_10px_0_rgba(0,0,0,0.2)] gap-1 bg-[rgba(19,62,128,0.5)] rounded-2xl text-white text-center px-8 py-16">
+        <h1 className="font-display text-4xl font-medium text-shadow-[0_2px_25px_rgba(8,25,63,0.3)]">
+          {result}
+        </h1>
+        <h2 className="font-display font-medium text-shadow-[0_2px_25px_rgba(8,25,63,0.3)] text-3xl">
+          {formatTime(ctx.timer)}
+        </h2>
+        <p className="font-footer text-lg">{message}</p>
       </div>
-    </>
+      <button
+        onClick={shareResult}
+        className="px-7 py-2 rounded-full bg-[rgba(28,68,128,0.5)] hover:bg-[rgba(28,68,128,0.8)] duration-300 ease-in-out backdrop-blur-sm hover:text-white mt-5 font-footer"
+      >
+        Share
+      </button>
+    </div>
   );
 };
 
