@@ -20,7 +20,7 @@ export default function ClosingLayout() {
           </h2>
           <Outlet context={{ timer }} />
           <Link to="/">
-            <p className="px-7 py-2 rounded-full border-white border bg-transparent text-white hover:text-white font-footer my-4 hover:bg-[rgba(28,68,128,0.5)] duration-300 ease-in-out backdrop-blur-sm">
+            <p className="px-7 py-2 rounded-full border-white border bg-transparent text-white hover:text-white font-footer my-4 hover:bg-[rgba(146,146,146,0.7)] duration-300 ease-in-out backdrop-blur-sm">
               Return to Home
             </p>
           </Link>
