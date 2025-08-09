@@ -43,7 +43,6 @@ const ShareResults: React.FC<ShareResultsProps> = ({ day, score }) => {
       "MDNichromeTest",
       "url('/assets/fonts/md-nichrome-test-cdnfonts/MDNichromeTest-Dark.otf')",
     );
-    console.log("canvas set up");
 
     font.load().then((font) => {
       document.fonts.add(font);
@@ -75,7 +74,7 @@ const ShareResults: React.FC<ShareResultsProps> = ({ day, score }) => {
     });
   }
 
-  useEffect(() => createShareCanvas, [ctx]);
+  useEffect(createShareCanvas, []);
 
   function downloadImage() {
     const canvas: HTMLCanvasElement = document.getElementById("share-canvas");
@@ -133,7 +132,7 @@ const ShareResults: React.FC<ShareResultsProps> = ({ day, score }) => {
         </div>
         <button
           onClick={shareReady ? shareResult : undefined}
-          className={`px-7 py-2 rounded-full ${shareReady ? "bg-[rgba(28,68,128,0.5)]" : "bg-[rgba(146,146,146,0.7)]"} hover:bg-[rgba(28,68,128,0.8)] duration-300 ease-in-out backdrop-blur-sm hover:text-white mt-5 font-footer`}
+          className={`px-7 py-2 rounded-full ${shareReady ? "bg-[rgba(28,68,128,0.5)] hover:bg-[rgba(28,68,128,0.8)]" : "bg-[rgba(146,146,146,0.7)]"}  duration-300 ease-in-out backdrop-blur-sm hover:text-white mt-5 font-footer`}
         >
           Share
         </button>
