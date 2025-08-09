@@ -46,6 +46,7 @@ const ShareResults: React.FC<ShareResultsProps> = ({ day, score }) => {
     console.log("canvas set up");
 
     font.load().then((font) => {
+      console.log("font ready");
       document.fonts.add(font);
       const timeStr = formatTime(ctx.timer);
       const total =
@@ -56,9 +57,11 @@ const ShareResults: React.FC<ShareResultsProps> = ({ day, score }) => {
       if (!canvasctx) {
         return canvas;
       }
+      console.log("canvas loaded");
       const image = new Image(540, 960);
       image.src = "/assets/Share Template.png";
       image.onload = () => {
+        console.log("image loaded");
         canvasctx.drawImage(image, 0, 0);
         canvasctx.font = "48px MDNichromeTest";
         canvasctx.fillStyle = "white";
@@ -71,11 +74,12 @@ const ShareResults: React.FC<ShareResultsProps> = ({ day, score }) => {
         canvasctx.fillText(`${score} out of ${total}`, 235, 375);
         canvasctx.fillText(`guessed correctly`, 204, 400);
         setShareReady(true);
+        console.log("share ready");
       };
     });
   }
 
-  useEffect(() => createShareCanvas, [ctx]);
+  useEffect(createShareCanvas, []);
 
   function downloadImage() {
     const canvas: HTMLCanvasElement = document.getElementById("share-canvas");
