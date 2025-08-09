@@ -133,7 +133,7 @@ const ShareResults: React.FC<ShareResultsProps> = ({ day, score }) => {
         </div>
         <button
           onClick={shareReady ? shareResult : undefined}
-          className={`px-7 py-2 rounded-full ${shareReady ? "bg-[rgba(28,68,128,0.5)]" : "bg-[rgba(146,146,146,0.7)]"} hover:bg-[rgba(28,68,128,0.8)] duration-300 ease-in-out backdrop-blur-sm hover:text-white mt-5 font-footer`}
+          className={`px-7 py-2 rounded-full ${shareReady ? "bg-[rgba(28,68,128,0.5)] hover:bg-[rgba(28,68,128,0.8)]" : "bg-[rgba(146,146,146,0.7)]"}  duration-300 ease-in-out backdrop-blur-sm hover:text-white mt-5 font-footer`}
         >
           Share
         </button>
