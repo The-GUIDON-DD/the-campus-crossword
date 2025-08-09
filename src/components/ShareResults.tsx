@@ -4,7 +4,6 @@ import data from "../data/crosswords.json";
 import { useOutletContext, useParams } from "react-router";
 import { CrosswordContext } from "@jaredreisinger/react-crossword";
 import { formatTime } from "../utils/utils";
-import { createShareCanvas } from "../utils/shareCanvas";
 
 const getFinalMessage = (day: number, score: number) => {
   const dayResult = resultsData.find((result) => result.day === day);
@@ -87,27 +86,31 @@ const ShareResults: React.FC<ShareResultsProps> = ({ day, score }) => {
   }
 
   function shareResult() {
-    downloadImage();
-    // if (
-    //   navigator.share &&
-    //   navigator.canShare
-    // ) {
-    //   createShareCanvas(ctx.timer).toBlob((blob) => {
-    //     const shareData = {
-    //       title: "Blue-lingo: The Campus Crossword",
-    //       files: [new File([blob], "Blue-lingo: The Campus Crossword.png",
-    //         { type: blob.type })]
-    //     };
+    if (navigator.share && navigator.canShare) {
+      const canvas: HTMLCanvasElement = document.getElementById("share-canvas");
+      canvas.toBlob(
+        (blob) => {
+          const shareData = {
+            title: "Blue-lingo: The Campus Crossword",
+            files: [
+              new File([blob], "Blue-lingo: The Campus Crossword.png", {
+                type: blob.type,
+              }),
+            ],
+          };
 
-    //     if (navigator.canShare(shareData)) {
-    //       navigator.share(shareData);
-    //     } else {
-    //       downloadImage();
-    //     }
-    //   }, "image/png", 1);
-    // } else {
-    //   downloadImage();
-    // }
+          if (navigator.canShare(shareData)) {
+            navigator.share(shareData);
+          } else {
+            downloadImage();
+          }
+        },
+        "image/png",
+        1,
+      );
+    } else {
+      downloadImage();
+    }
   }
 
   return (
