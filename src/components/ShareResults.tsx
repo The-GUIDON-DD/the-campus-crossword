@@ -51,6 +51,8 @@ const ShareResults: React.FC<ShareResultsProps> = ({ day, score }) => {
         Object.keys(data[day - 1].crossword.across).length +
         Object.keys(data[day - 1].crossword.down).length;
 
+      const { _, message } = getFinalMessage(day, 9);
+
       const canvasctx = canvas.getContext("2d");
       if (!canvasctx) {
         return canvas;
@@ -69,6 +71,28 @@ const ShareResults: React.FC<ShareResultsProps> = ({ day, score }) => {
         canvasctx.shadowColor = "rgba(8,25,63,0)";
         canvasctx.fillText(`${score} out of ${total}`, 235, 375);
         canvasctx.fillText(`guessed correctly`, 204, 400);
+        canvasctx.font = "12px Chivo";
+        switch (message) {
+          case "True blue indeed!": {
+            canvasctx.fillText(message, 220, 480);
+            break;
+          }
+          case "That's okay, now you know more!": {
+            canvasctx.fillText("That's okay!", 235, 480);
+            canvasctx.fillText("Now you know more", 213, 495);
+            break;
+          }
+          case "Keep trying, you’re on the right track!": {
+            canvasctx.fillText("Keep trying,", 235, 480);
+            canvasctx.fillText("you're on the right track!", 200, 495);
+            break;
+          }
+          case "Aww, that was close! Better luck next time 🫡": {
+            canvasctx.fillText("Aww, that was close!", 213, 480);
+            canvasctx.fillText("Better luck next time 🫡", 210, 495);
+            break;
+          }
+        }
         setShareReady(true);
       };
     });
