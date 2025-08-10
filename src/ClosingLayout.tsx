@@ -10,9 +10,9 @@ export default function ClosingLayout() {
   return (
     <div className="w-full flex flex-col gap-0">
       <main className="text-black w-full flex flex-col items-center grow">
-        <section className="flex flex-col items-center justify-center size-full min-h-screen text-white backdrop-blur-xs">
+        <section className="flex flex-col items-center justify-center size-full min-h-screen text-white backdrop-blur-xs mt-2">
           <img src="/assets/LogoLight.svg" alt="" />
-          <h1 className="uppercase font-display text-5xl md:text-7xl text-center text-shadow-[0_2px_15px_rgba(8,25,63,0.3)] font-semibold mt-8">
+          <h1 className="uppercase font-display text-5xl md:text-7xl text-center text-shadow-[0_2px_15px_rgba(8,25,63,0.3)] font-semibold mt-2">
             BLUE-LINGO
           </h1>
           <h2 className="capitalize font-display text-4xl md:text-6xl text-shadow-[0_2px_15px_rgba(8,25,63,0.3)] font-medium text-center">
