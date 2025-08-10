@@ -15,7 +15,6 @@
 #root {
   width: 100%;
   background: center / cover no-repeat url("/assets/BG.png");
-  overflow-y: scroll;
 }
 
 :root {
