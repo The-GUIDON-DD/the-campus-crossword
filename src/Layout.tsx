@@ -2,8 +2,8 @@ import { Outlet } from "react-router";
 
 export default function Layout() {
   return (
-    <div className="w-full h-dvh flex flex-col gap-0 overflow-y-scroll">
-      <main className="text-black w-full flex flex-col items-center grow py-10">
+    <div className="w-full flex flex-col gap-0 overflow-y-scroll">
+      <main className="text-black min-h-dvh w-full flex flex-col items-center grow py-10">
         <Outlet />
       </main>
       <footer className="hidden lg:block grow-0 pl-4 w-screen py-2 bg-[rgba(19,62,128,0.6)] backdrop-blur-xs">
