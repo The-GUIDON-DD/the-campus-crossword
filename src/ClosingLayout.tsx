@@ -11,7 +11,7 @@ export default function ClosingLayout() {
     <div className="w-full flex flex-col gap-0">
       <main className="text-black w-full flex flex-col items-center grow">
         <section className="flex flex-col items-center justify-center size-full min-h-screen text-white backdrop-blur-xs">
-          <img src="/assets/LogoLongWhite.svg" alt="" />
+          <img src="/assets/LogoLight.svg" alt="" />
           <h1 className="uppercase font-display text-5xl md:text-7xl text-center text-shadow-[0_2px_15px_rgba(8,25,63,0.3)] font-semibold mt-8">
             BLUE-LINGO
           </h1>
