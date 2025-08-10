@@ -31,6 +31,14 @@ export default function SingleClues({ day }) {
       );
   }
 
+  let clue = "";
+  if (currentNumber.length == 0) {
+    clue =
+      crossword[currentDirection][Object.keys(crossword[currentDirection])[0]];
+  } else {
+    clue = crossword[currentDirection][currentNumber];
+  }
+
   return focused ? (
     <div className="w-full bg-[rgba(28,68,128,0.5)] flex justify-between items-center lg:hidden font-body text-white backdrop-blur-xs mt-4 px-4 rounded-sm">
       <button
@@ -41,8 +49,7 @@ export default function SingleClues({ day }) {
         <FaChevronLeft color="white" size={32} />
       </button>
       <p className="py-4 mx-4 text-center">
-        {currentNumber}-{currentDirection}:{" "}
-        {crossword[currentDirection][currentNumber].clue}
+        {currentNumber}-{currentDirection}: {clue.clue}
       </p>
       <button
         onClick={() => {
