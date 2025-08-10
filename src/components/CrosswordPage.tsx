@@ -51,7 +51,7 @@ function CrosswordPage() {
 
   return (
     <>
-      <div className="w-full h-dvh flex flex-col gap-0">
+      <div className="w-full h-full flex flex-col gap-0">
         <main className="text-black w-full flex flex-col items-center grow">
           <section className="flex flex-row flex-wrap w-full px-20 items-center justify-center md:justify-between">
             <Link to="/">
