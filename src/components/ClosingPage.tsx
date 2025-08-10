@@ -7,7 +7,7 @@ function ClosingPage() {
   const { gameIndex } = useParams();
   function getClosingMessage() {
     if (gameIndex < 2) {
-      return `That's a wrap for Day ${parseInt(gameIndex) + 1} of the Blue-lingo: The Campus Crossword.\n\nYou've unlocked key terms that are commonly used in both academic and campus slang, now you are one step closer to mastering the Atenean slang!\n\nCome back tomorrow for a new crossword to challenge your skills and put your knowledge to the test.`;
+      return `That's a wrap for Day ${parseInt(gameIndex) + 1} of the Blue-lingo: The Campus Crossword.\n\nYou've unlocked key terms that are commonly used in both academic and campus slang. Now, you are one step closer to mastering the Atenean slang!\n\nCome back tomorrow for a new crossword to challenge your skills and put your knowledge to the test.`;
     } else {
       return `Congratulations! You have officially completed the final day of The Campus Crossword. Along the way, you’ve likely picked up some valuable terms and common slang used by fellow Ateneans that you may or may not already know! Despite the jitters and uncertainty a new academic year brings, you’re now ready to take on another year with lingo that you can rock on campus!`;
     }
