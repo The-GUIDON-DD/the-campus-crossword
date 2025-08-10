@@ -1,6 +1,7 @@
 import { useContext } from "react";
 
 import { CrosswordContext } from "@jaredreisinger/react-crossword";
+import { FaChevronLeft, FaChevronRight } from "react-icons/fa6";
 import data from "../data/crosswords.json";
 
 export default function SingleClues({ day }) {
@@ -32,26 +33,24 @@ export default function SingleClues({ day }) {
 
   return focused ? (
     <div className="w-full bg-[rgba(28,68,128,0.5)] flex justify-between items-center lg:hidden font-body text-white backdrop-blur-xs mt-4 px-4 rounded-sm">
-      <img
-        src="/assets/chevron-right.svg"
-        alt=""
-        className={`scale-x-[-1] cursor-pointer w-10 shrink-0`}
+      <button
         onClick={() => {
           handleQuestionChange("prev");
         }}
-      />
+      >
+        <FaChevronLeft color="white" size={32} />
+      </button>
       <p className="py-4 mx-4 text-center">
         {currentNumber}-{currentDirection}:{" "}
         {crossword[currentDirection][currentNumber].clue}
       </p>
-      <img
-        src="/assets/chevron-right.svg"
-        alt=""
-        className="cursor-pointer w-10 shrink-0"
+      <button
         onClick={() => {
           handleQuestionChange("next");
         }}
-      />
+      >
+        <FaChevronRight color="white" size={32} />
+      </button>
     </div>
   ) : (
     <></>
