@@ -8,14 +8,14 @@ import { FaXTwitter, FaTiktok } from "react-icons/fa6";
 export default function ClosingLayout() {
   const { timer } = useOutletContext();
   return (
-    <div className="w-full h-dvh flex flex-col gap-0">
+    <div className="w-full flex flex-col gap-0">
       <main className="text-black w-full flex flex-col items-center grow">
         <section className="flex flex-col items-center justify-center size-full min-h-screen text-white backdrop-blur-xs">
           <img src="/assets/LogoLongWhite.svg" alt="" />
-          <h1 className="uppercase font-display text-7xl text-shadow-[0_2px_15px_rgba(8,25,63,0.3)] font-semibold mt-8">
+          <h1 className="uppercase font-display text-5xl md:text-7xl text-center text-shadow-[0_2px_15px_rgba(8,25,63,0.3)] font-semibold mt-8">
             BLUE-LINGO
           </h1>
-          <h2 className="capitalize font-display text-6xl text-shadow-[0_2px_15px_rgba(8,25,63,0.3)] font-medium text-center">
+          <h2 className="capitalize font-display text-4xl md:text-6xl text-shadow-[0_2px_15px_rgba(8,25,63,0.3)] font-medium text-center">
             The Campus Crossword
           </h2>
           <Outlet context={{ timer }} />
