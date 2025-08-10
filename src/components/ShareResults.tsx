@@ -123,7 +123,7 @@ const ShareResults: React.FC<ShareResultsProps> = ({ day, score }) => {
           };
 
           if (navigator.canShare(shareData)) {
-            navigator.share(shareData);
+            navigator.share(shareData).catch(() => downloadImage());
           } else {
             downloadImage();
           }
