@@ -2,7 +2,7 @@ import { Outlet } from "react-router";
 
 export default function Layout() {
   return (
-    <div className="w-full h-dvh flex flex-col gap-0">
+    <div className="w-full h-dvh flex flex-col gap-0 overflow-y-scroll">
       <main className="text-black w-full flex flex-col items-center grow py-10">
         <Outlet />
       </main>
