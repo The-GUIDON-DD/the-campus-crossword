@@ -13,7 +13,7 @@ export default function Home() {
           <h2 className="capitalize font-display text-6xl text-center text-shadow-[0_2px_15px_rgba(8,25,63,0.3)] font-medium">
             The Campus Crossword
           </h2>
-          <section className="mt-5 w-8/12 h-5/12 flex flex-col items-center justify-center gap-4 text-center font-footer text-shadow-[0_2px_15px_rgba(8,25,63,0.3)]">
+          <section className="mt-5 w-8/12 min-h-5/12 flex flex-col items-center justify-center gap-4 text-center font-footer text-shadow-[0_2px_15px_rgba(8,25,63,0.3)]">
             <p>Hey Ateneans!</p>
             <p>
               Adapting to a diverse environment while catching up with school
