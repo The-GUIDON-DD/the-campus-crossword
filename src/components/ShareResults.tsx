@@ -51,7 +51,7 @@ const ShareResults: React.FC<ShareResultsProps> = ({ day, score }) => {
         Object.keys(data[day - 1].crossword.across).length +
         Object.keys(data[day - 1].crossword.down).length;
 
-      const { _, message } = getFinalMessage(day, 9);
+      const { _, message } = getFinalMessage(day, score);
 
       const canvasctx = canvas.getContext("2d");
       if (!canvasctx) {
