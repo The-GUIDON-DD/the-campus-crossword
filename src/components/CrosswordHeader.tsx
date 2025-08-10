@@ -37,7 +37,7 @@ export default function CrosswordHeader({
           <Timer ref={timerRef} />
         </section>
         <section>
-          <h1 className="font-display font-medium text-xl lg:text-3xl text-shadow-lg text-white">
+          <h1 className="font-display font-medium text-xl lg:text-3xl text-shadow-lg text-white text-center">
             {`DAY ${dayNumber}: ${theme}`}
           </h1>
         </section>
