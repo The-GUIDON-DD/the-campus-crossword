@@ -8,7 +8,7 @@ function CrosswordComponent({ day }) {
   return (
     <div className="flex flex-row w-full pt-5 lg:p-10 lg:pr-5 justify-center">
       <div className="w-full flex flex-col items-center">
-        <div className="px-4 w-full min-w-80 max-w-200 lg:max-w-[auto]">
+        <div className="px-4 w-full min-w-70 max-w-full lg:max-w-[auto]">
           <CrosswordGrid />
         </div>
         <SingleClues day={day} />

@@ -63,12 +63,12 @@ function CrosswordPage() {
               </section>
             </Link>
             <Link to="/archives">
-              <p className="px-7 py-2 rounded-full border-white border bg-transparent shadow-[0_4px_12px_0_rgba(0,0,0,0.2)] duration-300 ease-in-out hover:bg-[rgba(146,146,146,0.7)] hover:text-white font-footer">
+              <p className="px-7 py-2 rounded-full border-white border bg-transparent shadow-[0_4px_12px_0_rgba(0,0,0,0.2)] duration-300 ease-in-out hover:bg-[rgba(146,146,146,0.7)] hover:text-white font-footer text-center">
                 See All Games
               </p>
             </Link>
           </section>
-          <section className="m-5 w-10/12 rounded-3xl bg-[#99A7B0]/30 backdrop-blur-sm shadow-[0_4px_12px_0_rgba(0,0,0,0.2)]">
+          <section className="m-5 w-11/12 sm:w-10/12 rounded-3xl bg-[#99A7B0]/30 backdrop-blur-sm shadow-[0_4px_12px_0_rgba(0,0,0,0.2)]">
             {pausedVisible && !exitVisible && (
               <PausedModal
                 startTimer={() => {
@@ -97,7 +97,7 @@ function CrosswordPage() {
                 highlightBackground: "rgba(28,68,128,0.7)",
               }}
             >
-              <section className="w-full p-10">
+              <section className="w-full p-2 sm:p-10">
                 <CrosswordHeader
                   timerRef={timerRef}
                   timerOn={timerOn}
