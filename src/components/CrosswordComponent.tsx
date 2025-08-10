@@ -19,7 +19,7 @@ function CrosswordComponent({ day }) {
             </button>
           </Link>
           <Link to="/" className="lg:hidden">
-            <button className="bg-[rgba(19,62,128,0.5)] text-white rounded-4xl mt-4 px-8 py-3 backdrop-blur-xs">
+            <button className="border border-white bg-transparent text-white rounded-4xl mt-4 px-8 py-3 backdrop-blur-xs">
               Exit
             </button>
           </Link>
