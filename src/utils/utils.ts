@@ -1,9 +1,14 @@
 import dayjs from "dayjs";
 
 export function getDay() {
-  const day = dayjs().isBefore(dayjs("2025-08-11"))
-    ? 0
-    : dayjs().diff(dayjs("2025-08-11"), "day");
+  if (dayjs().isBefore(dayjs("2025-08-11"))) {
+    return 0;
+  }
+
+  const day = dayjs().diff(dayjs("2025-08-11"), "day");
+  if (day > 2) {
+    return 2;
+  }
   return day;
 }
 
