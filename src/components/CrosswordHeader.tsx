@@ -29,7 +29,7 @@ export default function CrosswordHeader({
 
   return (
     <>
-      <header className="crossword-header flex flex-col lg:flex-row justify-between items-center w-full lg:p-0 lg:mb-8 h-[50px] gap-x-4 gap-2-y mb-4">
+      <header className="crossword-header flex flex-col lg:flex-row justify-between items-center w-full lg:p-0 lg:mb-8 gap-x-4 gap-2-y mb-4">
         <section className="timer flex flex-row gap-2 w-25 justify-center items-center font-bold text-white font-body rounded-3xl bg-[#3A6B9F] px-5 py-2">
           <button onClick={toggleTime}>
             {timerOn ? <IoMdPause /> : <IoMdPlay />}
