@@ -122,8 +122,8 @@ function CrosswordPage() {
             Written by <strong>Bree Bernabe</strong> and{" "}
             <strong>Alekxie Castaños</strong>, Designed by{" "}
             <strong>Shami Sawalha</strong>, Developed by{" "}
-            <strong>Paige Carbonell</strong>, <strong>Cheska Huang</strong>, and{" "}
-            <strong>Abby Montayre</strong>
+            <strong>Paige Carbonell</strong>, <strong>Cheska Huang</strong>,{" "}
+            <strong>Waleed Lugod</strong>, and <strong>Abby Montayre</strong>
           </p>
         </footer>
       </div>

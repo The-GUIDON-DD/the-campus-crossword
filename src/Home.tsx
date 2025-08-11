@@ -7,7 +7,7 @@ export default function Home() {
       <section className="size-full flex justify-center md:justify-end items-start">
         <section className="h-full w-full md:w-7/12 flex flex-col items-center justify-start text-white text-center">
           <img src="/assets/LogoLight.png" className="mb-7 h-8" alt="" />
-          <h1 className="uppercase font-display text-7xl text-center text-shadow-[0_2px_15px_rgba(8,25,63,0.3)] font-medium">
+          <h1 className="uppercase font-display text-7xl text-center text-shadow-[0_2px_15px_rgba(8,25,63,0.3)] font-semibold">
             BLUE-LINGO
           </h1>
           <h2 className="capitalize font-display text-6xl text-center text-shadow-[0_2px_15px_rgba(8,25,63,0.3)] font-medium">
