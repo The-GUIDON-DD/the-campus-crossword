@@ -1,15 +1,7 @@
-import dayjs from "dayjs";
-
+const currentDay = 0;
 export function getDay() {
-  if (dayjs().isBefore(dayjs("2025-08-11"))) {
-    return 0;
-  }
-
-  const day = dayjs().diff(dayjs("2025-08-11"), "day");
-  if (day > 2) {
-    return 2;
-  }
-  return day;
+  // this is kind of redundant but its because I don't want to replace it everywhere
+  return currentDay;
 }
 
 export function formatTime(ticks: number) {
