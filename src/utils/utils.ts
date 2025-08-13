@@ -1,4 +1,4 @@
-const currentDay = 1;
+const currentDay = 2;
 export function getDay() {
   // this is kind of redundant but its because I don't want to replace it everywhere
   return currentDay;
